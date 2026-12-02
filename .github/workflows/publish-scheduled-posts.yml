@@ -28,7 +28,7 @@ jobs:
             POSTDATE=$(echo "$FILENAME" | cut -c1-10)
             echo "$POSTDATE" | grep -qE '^[0-9]{4}-[0-9]{2}-[0-9]{2}$' || continue
 
-            if [ "$POSTDATE" \<= "$TODAY" ]; then
+            if [[ "$POSTDATE" <= "$TODAY" ]]; then
               TITLE=$(grep -o 'property="og:title" content="[^"]*"' "$FILE" | sed 's/property="og:title" content="//;s/"$//')
               DESCRIPTION=$(grep -o 'property="og:description" content="[^"]*"' "$FILE" | sed 's/property="og:description" content="//;s/"$//')
               IMAGE=$(grep -o 'property="og:image" content="[^"]*"' "$FILE" | sed 's/property="og:image" content="//;s/"$//')
@@ -52,8 +52,8 @@ jobs:
             [ -f "$FILE" ] || continue
             POSTDATE=$(echo "$(basename "$FILE")" | cut -c1-10)
             echo "$POSTDATE" | grep -qE '^[0-9]{4}-[0-9]{2}-[0-9]{2}$' || continue
-            if [ "$POSTDATE" \<= "$TODAY" ]; then
-              if [ -z "$LATEST_BLOG" ] || [ "$POSTDATE" \> "$(basename "$LATEST_BLOG" | cut -c1-10)" ]; then
+            if [[ "$POSTDATE" <= "$TODAY" ]]; then
+              if [[ -z "$LATEST_BLOG" || "$POSTDATE" > "$(basename "$LATEST_BLOG" | cut -c1-10)" ]]; then
                 LATEST_BLOG="$FILE"
               fi
             fi
@@ -64,7 +64,7 @@ jobs:
             for FILE in blog/_scheduled/*-blog.html; do
               [ -f "$FILE" ] || continue
               POSTDATE=$(echo "$(basename "$FILE")" | cut -c1-10)
-              if echo "$POSTDATE" | grep -qE '^[0-9]{4}-[0-9]{2}-[0-9]{2}$' && [ "$POSTDATE" \<= "$TODAY" ]; then
+              if echo "$POSTDATE" | grep -qE '^[0-9]{4}-[0-9]{2}-[0-9]{2}$' && [[ "$POSTDATE" <= "$TODAY" ]]; then
                 rm "$FILE"
               fi
             done
