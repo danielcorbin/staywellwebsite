@@ -14,6 +14,15 @@
     </image>
     <atom:link href="https://staywellforlife.com/feed.xml" rel="self" type="application/rss+xml"/>
 
+        <item>
+      <title><![CDATA[The Holiday Season Is Doing Something to Your Body. Here's What It Is.]]></title>
+      <link>https://staywellforlife.com/blog/holiday-stress.html</link>
+      <guid isPermaLink="true">https://staywellforlife.com/blog/holiday-stress.html</guid>
+      <description><![CDATA[Financial pressure, disrupted sleep, sugar, alcohol, overscheduling. Each one raises cortisol on its own. Stack them for six weeks and your body is running in a low-grade stress state almost continuously.]]></description>
+      <pubDate>Tue, 01 Dec 2026 13:00:00 +0000</pubDate>
+      <enclosure url="https://staywellforlife.com/images/blog-holiday-stress.jpg" type="image/jpeg" length="0"/>
+    </item>
+
     <item>
       <title>Gratitude Is Medicine: How Your Emotions Affect Your Health</title>
       <link>https://staywellforlife.com/blog/gratitude-health.html</link>
