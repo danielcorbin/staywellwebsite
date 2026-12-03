@@ -105,6 +105,8 @@
   .price-details summary::after{content:'+';font-size:1.1rem;color:var(--brass);font-weight:400;}
   .price-details[open] summary::after{content:'\2212';}
   .price-details-body{padding-top:0.8rem;}
+  .pd-title{font-size:0.83rem;font-weight:600;color:var(--olive-deep);}
+  .m-amt .m-amt-label{display:block;margin-bottom:0.2rem;}
   .pd-row{display:flex;justify-content:space-between;gap:0.8rem;padding:0.45rem 0;border-top:1px solid var(--line);font-size:0.83rem;color:var(--ink-soft);}
   .pd-row:first-child{border-top:none;}
   .pd-note{font-size:0.78rem;color:var(--ink-soft);margin-top:0.7rem;}
@@ -254,10 +256,10 @@ End Meta Pixel Code -->
 <div class="m-card">
 <div class="eyebrow" data-i18n="memberships.div15">Entry</div>
 <h3 data-i18n="memberships.h316">Access Membership</h3>
-<div class="m-amt">$35<span data-i18n="memberships.span17"> /mo starting</span></div>
+<div class="m-amt"><span class="m-amt-label" data-i18n="memberships.adultLabel">Adult membership</span>$49<span data-i18n="memberships.span17">/mo</span></div>
 <p class="desc" data-i18n="memberships.p18">Pay-as-you-go visits for standard primary care only. Peptide Therapy, Anti-Aging &amp; Longevity, Hormone Optimization, and our other Functional Medicine Programs are not included.</p>
-<details class="price-details">
-<summary data-i18n="memberships.pdSummary">View Full Pricing Details</summary>
+<div class="price-details">
+<div class="pd-title" data-i18n="memberships.pdTitle">Full Pricing Details</div>
 <div class="price-details-body">
 <div class="pd-row"><span data-i18n="memberships.span19">Ages &lt;18</span><span data-i18n="memberships.span20">$35/mo</span></div>
 <div class="pd-row"><span data-i18n="memberships.span21">Ages 18+</span><span data-i18n="memberships.span22">$49/mo</span></div>
@@ -265,7 +267,7 @@ End Meta Pixel Code -->
 <div class="pd-row"><span data-i18n="memberships.span25">Annual wellness exam</span><span data-i18n="memberships.span26">$79</span></div>
 <p class="pd-note" data-i18n="memberships.p27">Enrollment fee: $50 per person ($100 family maximum). Quarterly billing saves 5%, biannual 8%, annual 10%.</p>
 </div>
-</details>
+</div>
 <a class="m-join-btn" data-i18n="memberships.a28" href="https://staywellforlife.hint.com/signup/access-membership2" target="_blank">Join Now</a>
 <div class="m-buttons">
 <div class="m-buttons-label" data-i18n="memberships.programsIncluded">Programs Included in This Membership</div>
@@ -276,10 +278,10 @@ End Meta Pixel Code -->
 <div class="m-card">
 <div class="eyebrow" data-i18n="memberships.div32">Standard</div>
 <h3 data-i18n="memberships.h333">Complete Membership</h3>
-<div class="m-amt">$55<span data-i18n="memberships.span34"> /mo starting</span></div>
+<div class="m-amt"><span class="m-amt-label" data-i18n="memberships.adultLabel">Adult membership</span>$99<span data-i18n="memberships.span34">/mo</span></div>
 <p class="desc" data-i18n="memberships.p35">Unlimited visits, no per-visit fee, for standard primary care, plus Peptide Therapy and Anti-Aging &amp; Longevity care. Hormone Optimization and our other Functional Medicine Programs are not included, but Complete members get a discounted program price on them.</p>
-<details class="price-details">
-<summary data-i18n="memberships.pdSummary">View Full Pricing Details</summary>
+<div class="price-details">
+<div class="pd-title" data-i18n="memberships.pdTitle">Full Pricing Details</div>
 <div class="price-details-body">
 <div class="pd-row"><span data-i18n="memberships.span38">Adult individual</span><span data-i18n="memberships.span39">$99/mo</span></div>
 <div class="pd-row"><span data-i18n="memberships.span36">Child individual (&lt;18, no adult enrolled in same household)</span><span data-i18n="memberships.span37">$55/mo</span></div>
@@ -288,7 +290,7 @@ End Meta Pixel Code -->
 <div class="pd-row"><span data-i18n="memberships.span42">Add a child (&lt;18, with adult enrolled in same household)</span><span data-i18n="memberships.span43">+$45/mo</span></div>
 <p class="pd-note" data-i18n="memberships.p46">Enrollment fee: $50 per person ($100 family maximum). Quarterly billing saves 5%, biannual 8%, annual 10%.</p>
 </div>
-</details>
+</div>
 <a class="m-join-btn" data-i18n="memberships.a47" href="https://staywellforlife.hint.com/signup/complete-membership" target="_blank">Join Now</a>
 <div class="m-buttons">
 <div class="m-buttons-label" data-i18n="memberships.programsIncluded">Programs Included in This Membership</div>
