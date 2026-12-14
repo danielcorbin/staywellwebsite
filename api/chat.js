@@ -73,6 +73,7 @@ Join a membership: staywellforlife.com/join
 Patient portal and booking: staywellforlife.com/portal
 Memberships and what is included: staywellforlife.com/staywell-memberships.html
 Pricing details: staywellforlife.com/staywell-pricing-details.html
+Practice policies (hours, cancellation, refunds, insurance, labs): staywellforlife.com/staywell-policies.html
 All services: staywellforlife.com/staywell-services.html
 Functional Medicine Programs: staywellforlife.com/staywell-functional-medicine.html
 FAQ: staywellforlife.com/staywell-faq.html
