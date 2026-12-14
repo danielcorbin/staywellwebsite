@@ -131,6 +131,25 @@
   .visit-btn{display:block;text-align:center;background:var(--brass);color:var(--olive-deep);font-weight:600;font-size:0.9rem;padding:0.8rem;margin-top:auto;}
   .visit-btn:hover{background:var(--brass-light);}
 
+  /* What's included comparison (differs by border style and symbol, not color) */
+  .wi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem;max-width:1100px;margin:0 auto;align-items:stretch;}
+  .wi-card{background:#fff;padding:2.2rem 1.8rem;display:flex;flex-direction:column;}
+  .wi-card .eyebrow{margin-bottom:0.4rem;}
+  .wi-card h3{font-size:1.4rem;margin-bottom:0.5rem;line-height:1.2;}
+  .wi-card .wi-sub{color:var(--ink-soft);font-size:0.88rem;margin-bottom:1rem;}
+  .wi-card ul{list-style:none;margin:0 0 1.4rem;padding:0;}
+  .wi-card li{position:relative;padding-left:1.6rem;margin-bottom:0.6rem;font-size:0.9rem;color:var(--ink);}
+  .wi-card li::before{position:absolute;left:0;top:0;font-weight:700;color:var(--olive-deep);}
+  .wi-card .wi-note{margin-top:auto;border-top:1px solid var(--line);padding-top:1rem;font-size:0.84rem;color:var(--ink-soft);}
+  .wi-in{border:3px solid var(--olive-deep);}
+  .wi-in li::before{content:"\2713";}
+  .wi-bill{border:1px solid var(--olive-deep);padding:calc(2.2rem + 2px) calc(1.8rem + 2px);}
+  .wi-bill li::before{content:"$";}
+  .wi-no{border:3px dashed var(--olive-deep);}
+  .wi-no li::before{content:"\2022";}
+  .wi-foot{max-width:760px;margin:2rem auto 0;text-align:center;color:var(--ink-soft);font-size:0.92rem;}
+  @media(max-width:820px){.wi-grid{grid-template-columns:1fr;}}
+
   /* Standalone programs grid */
   .program-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);max-width:1100px;margin:0 auto;}
   .program-card{background:#fff;padding:2.2rem 1.8rem;display:flex;flex-direction:column;}
@@ -257,7 +276,7 @@ End Meta Pixel Code -->
 <div class="eyebrow" data-i18n="memberships.div15">Entry</div>
 <h3 data-i18n="memberships.h316">Access Membership</h3>
 <div class="m-amt"><span class="m-amt-label" data-i18n="memberships.adultLabel">Adult membership</span>$49<span data-i18n="memberships.span17">/mo</span></div>
-<p class="desc" data-i18n="memberships.p18">Pay-as-you-go visits for standard primary care only. Peptide Therapy, Anti-Aging &amp; Longevity, Hormone Optimization, and our other Functional Medicine Programs are not included.</p>
+<p class="desc" data-i18n="memberships.p18">Visits are $49 each. Includes standard primary care and every treatment option we offer: HRT and TRT, weight management, peptide therapy, anti-aging and longevity care, and gender-affirming hormone therapy. Functional Medicine Programs are not included.</p>
 <div class="price-details">
 <div class="pd-title" data-i18n="memberships.pdTitle">Full Pricing Details</div>
 <div class="price-details-body">
@@ -273,13 +292,17 @@ End Meta Pixel Code -->
 <div class="m-buttons-label" data-i18n="memberships.programsIncluded">Programs Included in This Membership</div>
 <a class="m-service-link" data-i18n="memberships.a29" href="staywell-dpc.html">Direct Primary Care</a>
 <a class="m-service-link" data-i18n="memberships.a30" href="staywell-medical-weight-loss.html">Weight Management</a>
+<a class="m-service-link" data-i18n="memberships.linkHrt" href="staywell-hormone-optimization.html#standard-hrt">HRT &amp; TRT</a>
+<a class="m-service-link" data-i18n="memberships.a49b" href="staywell-peptide-therapy.html">Peptide Therapy</a>
+<a class="m-service-link" data-i18n="memberships.a49c" href="staywell-longevity.html">Anti-Aging &amp; Longevity</a>
+<a class="m-service-link" data-i18n="memberships.linkGaht" href="staywell-gaht.html">Gender Affirming Care</a>
 </div>
 </div>
 <div class="m-card">
 <div class="eyebrow" data-i18n="memberships.div32">Standard</div>
 <h3 data-i18n="memberships.h333">Complete Membership</h3>
 <div class="m-amt"><span class="m-amt-label" data-i18n="memberships.adultLabel">Adult membership</span>$99<span data-i18n="memberships.span34">/mo</span></div>
-<p class="desc" data-i18n="memberships.p35">Unlimited visits, no per-visit fee, for standard primary care, plus Peptide Therapy and Anti-Aging &amp; Longevity care. Hormone Optimization and our other Functional Medicine Programs are not included, but Complete members get a discounted program price on them.</p>
+<p class="desc" data-i18n="memberships.p35">Unlimited visits with no per-visit fee. Includes standard primary care and every treatment option we offer: HRT and TRT, weight management, peptide therapy, anti-aging and longevity care, and gender-affirming hormone therapy. Functional Medicine Programs are not included, but Complete members get a discounted program price.</p>
 <div class="price-details">
 <div class="pd-title" data-i18n="memberships.pdTitle">Full Pricing Details</div>
 <div class="price-details-body">
@@ -296,20 +319,74 @@ End Meta Pixel Code -->
 <div class="m-buttons-label" data-i18n="memberships.programsIncluded">Programs Included in This Membership</div>
 <a class="m-service-link" data-i18n="memberships.a48" href="staywell-dpc.html">Direct Primary Care</a>
 <a class="m-service-link" data-i18n="memberships.a49" href="staywell-medical-weight-loss.html">Weight Management</a>
+<a class="m-service-link" data-i18n="memberships.linkHrt" href="staywell-hormone-optimization.html#standard-hrt">HRT &amp; TRT</a>
 <a class="m-service-link" data-i18n="memberships.a49b" href="staywell-peptide-therapy.html">Peptide Therapy</a>
 <a class="m-service-link" data-i18n="memberships.a49c" href="staywell-longevity.html">Anti-Aging &amp; Longevity</a>
+<a class="m-service-link" data-i18n="memberships.linkGaht" href="staywell-gaht.html">Gender Affirming Care</a>
 </div>
 </div>
 </div>
 </div>
 </section>
-<section class="section section-deep" id="pay-per-visit">
+<section class="section section-deep" id="whats-included">
+<div class="container">
+<div class="section-head">
+<div class="eyebrow" data-i18n="memberships.wiEyebrow">What's Included</div>
+<h2 data-i18n="memberships.wiH2">What your membership covers, and what costs extra</h2>
+<div class="divider"></div>
+<p data-i18n="memberships.wiIntro">Every treatment option below is included with both Access and Complete, and is also available pay per visit. The difference between the two memberships is how you pay for visits, not which care you can get.</p>
+</div>
+<div class="wi-grid">
+<div class="wi-card wi-in">
+<div class="eyebrow" data-i18n="memberships.wiInTag">Included</div>
+<h3 data-i18n="memberships.wiInH">With every membership</h3>
+<p class="wi-sub" data-i18n="memberships.wiInSub">Your visits, prescribing, and monitoring for:</p>
+<ul>
+<li data-i18n="memberships.wiIn1">Standard primary care</li>
+<li data-i18n="memberships.wiIn2">HRT and TRT</li>
+<li data-i18n="memberships.wiIn3">Medical weight loss, including GLP-1 medications</li>
+<li data-i18n="memberships.wiIn4">Peptide therapy</li>
+<li data-i18n="memberships.wiIn5">Anti-aging and longevity care</li>
+<li data-i18n="memberships.wiIn6">Gender-affirming hormone therapy</li>
+</ul>
+<p class="wi-note" data-i18n="memberships.wiInNote">Access visits are $49 each. Complete includes unlimited visits with no per-visit fee.</p>
+</div>
+<div class="wi-card wi-bill">
+<div class="eyebrow" data-i18n="memberships.wiBillTag">Billed separately</div>
+<h3 data-i18n="memberships.wiBillH">With or without a membership</h3>
+<p class="wi-sub" data-i18n="memberships.wiBillSub">These are paid for in addition to your visits:</p>
+<ul>
+<li data-i18n="memberships.wiBill1">Medications and compounded products, including hormones, peptides, and GLP-1 medications</li>
+<li data-i18n="memberships.wiBill2">Labs and imaging, beyond the standard annual panel included with Complete</li>
+<li data-i18n="memberships.wiBill3">Supplements</li>
+<li data-i18n="memberships.wiBill4">Xeomin for aesthetics, $12 per unit, or $11 per unit for Complete members (no membership required)</li>
+</ul>
+<p class="wi-note" data-i18n="memberships.wiBillNote">Members receive discounted lab pricing, and Complete members also receive a supplement discount.</p>
+</div>
+<div class="wi-card wi-no">
+<div class="eyebrow" data-i18n="memberships.wiNoTag">Not included</div>
+<h3 data-i18n="memberships.wiNoH">In any membership</h3>
+<p class="wi-sub" data-i18n="memberships.wiNoSub">Functional Medicine Programs, each sold on its own with its own program fee:</p>
+<ul>
+<li data-i18n="memberships.wiNo1">Hormone Optimization for men and women</li>
+<li data-i18n="memberships.wiNo2">Mycotoxin &amp; Mold Illness Program</li>
+<li data-i18n="memberships.wiNo3">Female Fertility Program</li>
+<li data-i18n="memberships.wiNo4">Male Fertility Program</li>
+<li data-i18n="memberships.wiNo5">HPA Axis Regulation Program</li>
+</ul>
+<p class="wi-note" data-i18n="memberships.wiNoNote">No membership is required to enroll. Complete members get a discounted program price.</p>
+</div>
+</div>
+<p class="wi-foot" data-i18n="memberships.wiFoot">Not sure whether you need standard hormone therapy or Hormone Optimization? Standard HRT and TRT are included with membership. Hormone Optimization is a deeper dive into functional labs that starts with herbs, supplements, and lifestyle changes, and adds hormone therapy only if you need it.</p>
+</div>
+</section>
+<section class="section" id="pay-per-visit">
 <div class="container">
 <div class="section-head">
 <div class="eyebrow" data-i18n="memberships.pvEyebrow">Pay Per Visit</div>
 <h2 data-i18n="memberships.pvH2">Prefer not to join? Pay per visit.</h2>
 <div class="divider"></div>
-<p data-i18n="memberships.pvIntro">No membership and no monthly fee. Choose the visit that fits what you need and pay as you go.</p>
+<p data-i18n="memberships.pvIntro">No membership and no monthly fee. Choose the visit that fits what you need and pay as you go. HRT and TRT, weight management, peptide therapy, and our other treatment options are all available pay per visit.</p>
 </div>
 <div class="visit-grid">
 <div class="visit-card">
@@ -345,13 +422,13 @@ End Meta Pixel Code -->
 <p class="visit-disclosure" data-i18n="memberships.pvDisc">Functional medicine consultations are provided by Daniel Corbin, DNP, APRN, FNP-C, who is currently pursuing functional medicine certification.</p>
 </div>
 </section>
-<section class="section">
+<section class="section section-deep">
 <div class="container">
 <div class="section-head" style="margin-bottom:0;">
 <div class="eyebrow" data-i18n="memberships.div100">Functional Medicine Programs</div>
 <h2 data-i18n="memberships.h2101">Looking for something beyond primary care?</h2>
 <div class="divider"></div>
-<p data-i18n="memberships.p102">Hormone Optimization, our Mycotoxin &amp; Mold Illness Program, and our Fertility Programs are separate Functional Medicine Programs, each sold on its own, no Access or Complete membership required to enroll.</p>
+<p data-i18n="memberships.p102">Hormone Optimization, our Mycotoxin &amp; Mold Illness Program, our HPA Axis Regulation Program, and our Fertility Programs are Functional Medicine Programs. They are not included in any membership. Each is sold on its own, no Access or Complete membership is required to enroll, and Complete members get a discounted program price.</p>
 <a class="btn-outline-dark" data-i18n="memberships.a103fm" href="staywell-functional-medicine.html" style="display:inline-block;margin-top:1.6rem;border:1px solid var(--olive-deep);color:var(--olive-deep);padding:0.85rem 1.8rem;font-weight:600;font-size:0.88rem;border-radius:2px;">Explore Functional Medicine Programs</a>
 </div>
 </div>
