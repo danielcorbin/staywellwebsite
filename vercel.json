@@ -119,6 +119,186 @@
       "source": "/membership",
       "destination": "/staywell-memberships.html",
       "permanent": true
+    },
+    {
+      "source": "/alzheimers-brain-health.html",
+      "destination": "/blog/alzheimers-brain-health.html",
+      "permanent": true
+    },
+    {
+      "source": "/black-health-in-america.html",
+      "destination": "/blog/black-health-in-america.html",
+      "permanent": true
+    },
+    {
+      "source": "/blood-sugar-basics.html",
+      "destination": "/blog/blood-sugar-basics.html",
+      "permanent": true
+    },
+    {
+      "source": "/colorectal-cancer-awareness.html",
+      "destination": "/blog/colorectal-cancer-awareness.html",
+      "permanent": true
+    },
+    {
+      "source": "/dpc-vs-traditional-insurance-cost-comparison.html",
+      "destination": "/blog/dpc-vs-traditional-insurance-cost-comparison.html",
+      "permanent": true
+    },
+    {
+      "source": "/dry-january.html",
+      "destination": "/blog/dry-january.html",
+      "permanent": true
+    },
+    {
+      "source": "/food-sensitivity.html",
+      "destination": "/blog/food-sensitivity.html",
+      "permanent": true
+    },
+    {
+      "source": "/functional-lab-testing.html",
+      "destination": "/blog/functional-lab-testing.html",
+      "permanent": true
+    },
+    {
+      "source": "/gratitude-health.html",
+      "destination": "/blog/gratitude-health.html",
+      "permanent": true
+    },
+    {
+      "source": "/health-goals.html",
+      "destination": "/blog/health-goals.html",
+      "permanent": true
+    },
+    {
+      "source": "/heart-disease-in-women.html",
+      "destination": "/blog/heart-disease-in-women.html",
+      "permanent": true
+    },
+    {
+      "source": "/holiday-stress.html",
+      "destination": "/blog/holiday-stress.html",
+      "permanent": true
+    },
+    {
+      "source": "/hpa-axis-dysfunction.html",
+      "destination": "/blog/hpa-axis-dysfunction.html",
+      "permanent": true
+    },
+    {
+      "source": "/insulin-resistance.html",
+      "destination": "/blog/insulin-resistance.html",
+      "permanent": true
+    },
+    {
+      "source": "/lgbtq-affirming-care-pride.html",
+      "destination": "/blog/lgbtq-affirming-care-pride.html",
+      "permanent": true
+    },
+    {
+      "source": "/lyme-disease-awareness.html",
+      "destination": "/blog/lyme-disease-awareness.html",
+      "permanent": true
+    },
+    {
+      "source": "/mens-health-awareness.html",
+      "destination": "/blog/mens-health-awareness.html",
+      "permanent": true
+    },
+    {
+      "source": "/mens-health-hormone-optimization.html",
+      "destination": "/blog/mens-health-hormone-optimization.html",
+      "permanent": true
+    },
+    {
+      "source": "/mental-health-body-connection.html",
+      "destination": "/blog/mental-health-body-connection.html",
+      "permanent": true
+    },
+    {
+      "source": "/mold-toxicity.html",
+      "destination": "/blog/mold-toxicity.html",
+      "permanent": true
+    },
+    {
+      "source": "/my-health-tips.html",
+      "destination": "/blog/my-health-tips.html",
+      "permanent": true
+    },
+    {
+      "source": "/new-year-health.html",
+      "destination": "/blog/new-year-health.html",
+      "permanent": true
+    },
+    {
+      "source": "/pmos.html",
+      "destination": "/blog/pmos.html",
+      "permanent": true
+    },
+    {
+      "source": "/sleep-apnea.html",
+      "destination": "/blog/sleep-apnea.html",
+      "permanent": true
+    },
+    {
+      "source": "/sperm-health.html",
+      "destination": "/blog/sperm-health.html",
+      "permanent": true
+    },
+    {
+      "source": "/spiritual-health-and-the-season-of-light.html",
+      "destination": "/blog/spiritual-health-and-the-season-of-light.html",
+      "permanent": true
+    },
+    {
+      "source": "/spring-allergies-vs-something-more.html",
+      "destination": "/blog/spring-allergies-vs-something-more.html",
+      "permanent": true
+    },
+    {
+      "source": "/there-is-no-best-diet.html",
+      "destination": "/blog/there-is-no-best-diet.html",
+      "permanent": true
+    },
+    {
+      "source": "/tuscarora-land-acknowledgement.html",
+      "destination": "/blog/tuscarora-land-acknowledgement.html",
+      "permanent": true
+    },
+    {
+      "source": "/vitamin-d.html",
+      "destination": "/blog/vitamin-d.html",
+      "permanent": true
+    },
+    {
+      "source": "/what-is-direct-primary-care.html",
+      "destination": "/blog/what-is-direct-primary-care.html",
+      "permanent": true
+    },
+    {
+      "source": "/what-is-healthshare-and-is-it-right-for-you.html",
+      "destination": "/blog/what-is-healthshare-and-is-it-right-for-you.html",
+      "permanent": true
+    },
+    {
+      "source": "/why-i-started-staywell-health.html",
+      "destination": "/blog/why-i-started-staywell-health.html",
+      "permanent": true
+    },
+    {
+      "source": "/why-sleep-matters-more-than-you-think.html",
+      "destination": "/blog/why-sleep-matters-more-than-you-think.html",
+      "permanent": true
+    },
+    {
+      "source": "/womens-hormone-health.html",
+      "destination": "/blog/womens-hormone-health.html",
+      "permanent": true
+    },
+    {
+      "source": "/your-thyroid-might-be-the-reason-you-feel-off.html",
+      "destination": "/blog/your-thyroid-might-be-the-reason-you-feel-off.html",
+      "permanent": true
     }
   ],
   "rewrites": [
