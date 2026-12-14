@@ -157,7 +157,9 @@ module.exports = async function handler(req, res) {
     });
     clearTimeout(timer);
     if (!r.ok) {
-      console.error('chat: upstream status', r.status); // never log message content
+      var why = '';
+      try { var eb = await r.json(); why = String((eb && eb.error && (eb.error.type + ': ' + eb.error.message)) || '').slice(0, 300); } catch (e2) {}
+      console.error('chat: upstream status', r.status, why); // error text only, never chat content
       res.status(502).json({ reply: FALLBACK[lang] });
       return;
     }
