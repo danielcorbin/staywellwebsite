@@ -147,7 +147,6 @@ module.exports = async function handler(req, res) {
       body: JSON.stringify({
         model: MODEL,
         max_tokens: MAX_TOKENS,
-        temperature: 0.3,
         system: [
           { type: 'text', text: RULES },
           { type: 'text', text: 'WEBSITE CONTENT (your only source of facts):\n\n' + KNOWLEDGE, cache_control: { type: 'ephemeral' } }
