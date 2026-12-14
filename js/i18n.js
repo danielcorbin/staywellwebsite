@@ -4086,3 +4086,12 @@
   // (e.g. after injecting content dynamically).
   window.staywellI18n = { getLang: getLang, setLang: setLang, applyTranslations: applyTranslations };
 })();
+
+/* staywell-chat-loader */
+// Loads the website chat assistant (js/chat.js) on every page that uses this file.
+(function () {
+  var s = document.createElement('script');
+  s.src = '/js/chat.js';
+  s.defer = true;
+  document.head.appendChild(s);
+})();
