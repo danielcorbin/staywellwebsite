@@ -165,7 +165,11 @@ module.exports = async function handler(req, res) {
     }
     const data = await r.json();
     const text = (data.content || []).filter(b => b.type === 'text').map(b => b.text).join('\n');
-    if (!text.trim()) { res.status(502).json({ reply: FALLBACK[lang] }); return; }
+    if (!text.trim()) {
+      console.error('chat: empty reply, stop_reason', data && data.stop_reason, 'blocks', JSON.stringify(((data && data.content) || []).map(b => b.type)), 'output_tokens', data && data.usage && data.usage.output_tokens);
+      res.status(502).json({ reply: FALLBACK[lang] });
+      return;
+    }
     res.status(200).json({ reply: clean(text) });
   } catch (e) {
     console.error('chat: error', e && e.name);
