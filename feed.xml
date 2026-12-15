@@ -14,7 +14,16 @@
     </image>
     <atom:link href="https://staywellforlife.com/feed.xml" rel="self" type="application/rss+xml"/>
 
-        <item>
+            <item>
+      <title><![CDATA[Your Blood Sugar Numbers Came Back Normal. Here's Why That Might Not Mean What You Think.]]></title>
+      <link>https://staywellforlife.com/blog/blood-sugar-basics.html</link>
+      <guid isPermaLink="true">https://staywellforlife.com/blog/blood-sugar-basics.html</guid>
+      <description><![CDATA[Fasting glucose and A1C are two of the most common labs ordered, and two of the most misread. Here's what they actually measure, what optimal looks like, and what yours might be telling you.]]></description>
+      <pubDate>Tue, 15 Dec 2026 13:00:00 +0000</pubDate>
+      <enclosure url="https://staywellforlife.com/images/blog-blood-sugar.jpg" type="image/jpeg" length="0"/>
+    </item>
+
+    <item>
       <title><![CDATA[The Holiday Season Is Doing Something to Your Body. Here's What It Is.]]></title>
       <link>https://staywellforlife.com/blog/holiday-stress.html</link>
       <guid isPermaLink="true">https://staywellforlife.com/blog/holiday-stress.html</guid>
