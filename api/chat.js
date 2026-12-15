@@ -7,7 +7,7 @@ const KNOWLEDGE = require('./_knowledge.js');
 const MODEL = process.env.CHAT_MODEL || 'claude-haiku-5-5';
 const MAX_USER_CHARS = 500;
 const MAX_HISTORY = 10;
-const MAX_TOKENS = 450;
+const MAX_TOKENS = 1024;
 
 const DEFAULT_ORIGINS = [
   /^https:\/\/(www\.)?staywellforlife\.com$/,
@@ -148,6 +148,7 @@ module.exports = async function handler(req, res) {
       body: JSON.stringify({
         model: MODEL,
         max_tokens: MAX_TOKENS,
+        thinking: { type: 'disabled' },
         system: [
           { type: 'text', text: RULES },
           { type: 'text', text: 'WEBSITE CONTENT (your only source of facts):\n\n' + KNOWLEDGE, cache_control: { type: 'ephemeral' } }
