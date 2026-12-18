@@ -1,49 +1,49 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:media="http://search.yahoo.com/mrss/">
-  <channel>
-    <title>Staywell Health Blog</title>
-    <link>https://staywellforlife.com/blog.html</link>
-    <description>Root-cause medicine, functional health, and practical guidance from Daniel Corbin, DNP, APRN, FNP-C at Staywell Health in Raleigh, NC.</description>
-    <language>en-us</language>
-    <managingEditor>daniel@staywellforlife.com (Daniel Corbin, DNP, APRN, FNP-C)</managingEditor>
-    <webMaster>daniel@staywellforlife.com (Daniel Corbin, DNP, APRN, FNP-C)</webMaster>
-    <image>
-      <url>https://staywellforlife.com/images/Logo.png</url>
-      <title>Staywell Health Blog</title>
-      <link>https://staywellforlife.com/blog.html</link>
-    </image>
-    <atom:link href="https://staywellforlife.com/feed.xml" rel="self" type="application/rss+xml"/>
-
-            <item>
-      <title><![CDATA[Your Blood Sugar Numbers Came Back Normal. Here's Why That Might Not Mean What You Think.]]></title>
-      <link>https://staywellforlife.com/blog/blood-sugar-basics.html</link>
-      <guid isPermaLink="true">https://staywellforlife.com/blog/blood-sugar-basics.html</guid>
-      <description><![CDATA[Fasting glucose and A1C are two of the most common labs ordered, and two of the most misread. Here's what they actually measure, what optimal looks like, and what yours might be telling you.]]></description>
-      <pubDate>Tue, 15 Dec 2026 13:00:00 +0000</pubDate>
-      <enclosure url="https://staywellforlife.com/images/blog-blood-sugar.jpg" type="image/jpeg" length="0"/>
-    </item>
-
-    <item>
-      <title><![CDATA[The Holiday Season Is Doing Something to Your Body. Here's What It Is.]]></title>
-      <link>https://staywellforlife.com/blog/holiday-stress.html</link>
-      <guid isPermaLink="true">https://staywellforlife.com/blog/holiday-stress.html</guid>
-      <description><![CDATA[Financial pressure, disrupted sleep, sugar, alcohol, overscheduling. Each one raises cortisol on its own. Stack them for six weeks and your body is running in a low-grade stress state almost continuously.]]></description>
-      <pubDate>Tue, 01 Dec 2026 13:00:00 +0000</pubDate>
-      <enclosure url="https://staywellforlife.com/images/blog-holiday-stress.jpg" type="image/jpeg" length="0"/>
-    </item>
-
-    <item>
-      <title>Gratitude Is Medicine: How Your Emotions Affect Your Health</title>
-      <link>https://staywellforlife.com/blog/gratitude-health.html</link>
-      <guid isPermaLink="true">https://staywellforlife.com/blog/gratitude-health.html</guid>
-      <pubDate>Sun, 15 Nov 2026 08:00:00 -0500</pubDate>
-      <description>The emotions you dwell in most often are quietly shaping your health. Here is what the science says about cortisol, chronic stress, and how gratitude works as medicine.</description>
-      <category>Stress &amp; Hormones</category>
-      <enclosure url="https://staywellforlife.com/images/blog-gratitude.jpg" length="150000" type="image/jpeg"/>
-      <media:content url="https://staywellforlife.com/images/blog-gratitude.jpg" medium="image" type="image/jpeg"/>
-      <content:encoded><![CDATA[<img src="https://staywellforlife.com/images/blog-gratitude.jpg" alt="Gratitude Is Medicine: How Your Emotions Affect Your Health" style="max-width:100%;height:auto;"/><p>The emotions you dwell in most often are quietly shaping your biology. Chronic negative emotional states raise cortisol, suppress immune function, and accelerate inflammation. Gratitude does the opposite.</p><p><a href="https://staywellforlife.com/blog/gratitude-health.html">Read the full post</a></p>]]></content:encoded>
-      <author>daniel@staywellforlife.com (Daniel Corbin, DNP, APRN, FNP-C)</author>
-    </item>
-
-  </channel>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:media="http://search.yahoo.com/mrss/" version="2.0">
+<channel>
+<title>Staywell Health Blog</title>
+<link>https://staywellforlife.com/blog.html</link>
+<description>Root-cause medicine, functional health, and practical guidance from Daniel Corbin, DNP, APRN, FNP-C at Staywell Health in Raleigh, NC.</description>
+<language>en-us</language>
+<managingEditor>daniel@staywellforlife.com (Daniel Corbin, DNP, APRN, FNP-C)</managingEditor>
+<webMaster>daniel@staywellforlife.com (Daniel Corbin, DNP, APRN, FNP-C)</webMaster>
+<image>
+<url>https://staywellforlife.com/images/Logo.png</url>
+<title>Staywell Health Blog</title>
+<link>https://staywellforlife.com/blog.html</link>
+</image>
+<atom:link href="https://staywellforlife.com/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title><![CDATA[Your Blood Sugar Numbers Came Back Normal. Here's Why That Might Not Mean What You Think.]]></title>
+<link>https://staywellforlife.com/blog/blood-sugar-basics.html</link>
+<guid isPermaLink="true">https://staywellforlife.com/blog/blood-sugar-basics.html</guid>
+<description><![CDATA[Fasting glucose and A1C are two of the most common labs ordered, and two of the most misread. Here's what they actually measure, what optimal looks like, and what yours might be telling you.]]></description>
+<pubDate>Tue, 15 Dec 2026 13:00:00 +0000</pubDate>
+<enclosure url="https://staywellforlife.com/images/blog-blood-sugar.jpg" type="image/jpeg" length="150000"/>
+<media:content url="https://staywellforlife.com/images/blog-blood-sugar.jpg" medium="image" type="image/jpeg"/>
+<content:encoded><![CDATA[<img src="https://staywellforlife.com/images/blog-blood-sugar.jpg" alt="Your Blood Sugar Numbers Came Back Normal. Here's Why That Might Not Mean What You Think." style="max-width:100%;height:auto;"/><p>Fasting glucose and A1C are two of the most common labs ordered, and two of the most misread. Here's what they actually measure, what optimal looks like, and what yours might be telling you.</p><p><a href="https://staywellforlife.com/blog/blood-sugar-basics.html">Read the full post</a></p>]]></content:encoded>
+</item>
+<item>
+<title><![CDATA[The Holiday Season Is Doing Something to Your Body. Here's What It Is.]]></title>
+<link>https://staywellforlife.com/blog/holiday-stress.html</link>
+<guid isPermaLink="true">https://staywellforlife.com/blog/holiday-stress.html</guid>
+<description><![CDATA[Financial pressure, disrupted sleep, sugar, alcohol, overscheduling. Each one raises cortisol on its own. Stack them for six weeks and your body is running in a low-grade stress state almost continuously.]]></description>
+<pubDate>Tue, 01 Dec 2026 13:00:00 +0000</pubDate>
+<enclosure url="https://staywellforlife.com/images/blog-holiday-stress.jpg" type="image/jpeg" length="150000"/>
+<media:content url="https://staywellforlife.com/images/blog-holiday-stress.jpg" medium="image" type="image/jpeg"/>
+<content:encoded><![CDATA[<img src="https://staywellforlife.com/images/blog-holiday-stress.jpg" alt="The Holiday Season Is Doing Something to Your Body. Here's What It Is." style="max-width:100%;height:auto;"/><p>Financial pressure, disrupted sleep, sugar, alcohol, overscheduling. Each one raises cortisol on its own. Stack them for six weeks and your body is running in a low-grade stress state almost continuously.</p><p><a href="https://staywellforlife.com/blog/holiday-stress.html">Read the full post</a></p>]]></content:encoded>
+</item>
+<item>
+<title>Gratitude Is Medicine: How Your Emotions Affect Your Health</title>
+<link>https://staywellforlife.com/blog/gratitude-health.html</link>
+<guid isPermaLink="true">https://staywellforlife.com/blog/gratitude-health.html</guid>
+<pubDate>Sun, 15 Nov 2026 08:00:00 -0500</pubDate>
+<description>The emotions you dwell in most often are quietly shaping your health. Here is what the science says about cortisol, chronic stress, and how gratitude works as medicine.</description>
+<category>Stress &amp; Hormones</category>
+<enclosure url="https://staywellforlife.com/images/blog-gratitude.jpg" length="150000" type="image/jpeg"/>
+<media:content url="https://staywellforlife.com/images/blog-gratitude.jpg" medium="image" type="image/jpeg"/>
+<content:encoded><![CDATA[<img src="https://staywellforlife.com/images/blog-gratitude.jpg" alt="Gratitude Is Medicine: How Your Emotions Affect Your Health" style="max-width:100%;height:auto;"/><p>The emotions you dwell in most often are quietly shaping your biology. Chronic negative emotional states raise cortisol, suppress immune function, and accelerate inflammation. Gratitude does the opposite.</p><p><a href="https://staywellforlife.com/blog/gratitude-health.html">Read the full post</a></p>]]></content:encoded>
+<author>daniel@staywellforlife.com (Daniel Corbin, DNP, APRN, FNP-C)</author>
+</item>
+</channel>
 </rss>
