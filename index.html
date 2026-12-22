@@ -5,17 +5,17 @@
 <script>(function(){if('scrollRestoration' in history){history.scrollRestoration='manual';}function staywellScrollTop(){if(!location.hash){window.scrollTo(0,0);}}window.addEventListener('pageshow',staywellScrollTop);})();</script>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title data-i18n="homepage.title">Direct Primary Care &amp; Functional Medicine in Raleigh, NC | Staywell Health</title>
-<meta name="description" content="Membership-based direct primary care and functional medicine in Raleigh, NC, including HRT, TRT, and hormone optimization. Also serving Wake Forest, Cary, Knightdale, Youngsville, and Rolesville. Book a free meet and greet."/>
+<title data-i18n="homepage.title">Raleigh Primary Care &amp; Functional Medicine | Staywell Health</title>
+<meta name="description" content="Membership-based direct primary care and functional medicine in Raleigh, NC, including HRT, TRT, and hormone optimization. Book a free meet and greet."/>
 <link rel="canonical" href="https://www.staywellforlife.com/index.html"/>
-<meta property="og:title" content="Direct Primary Care &amp; Functional Medicine in Raleigh, NC | Staywell Health"/>
-<meta property="og:description" content="Membership-based direct primary care and functional medicine in Raleigh, NC, including HRT, TRT, and hormone optimization. Also serving Wake Forest, Cary, Knightdale, Youngsville, and Rolesville."/>
+<meta property="og:title" content="Raleigh Primary Care &amp; Functional Medicine | Staywell Health"/>
+<meta property="og:description" content="Membership-based direct primary care and functional medicine in Raleigh, NC, including HRT, TRT, and hormone optimization. Book a free meet and greet."/>
 <meta property="og:image" content="https://www.staywellforlife.com/images/hero-background.jpg"/>
 <meta property="og:url" content="https://www.staywellforlife.com/index.html"/>
 <meta property="og:type" content="website"/>
 <meta name="twitter:card" content="summary_large_image"/>
-<meta name="twitter:title" content="Direct Primary Care &amp; Functional Medicine in Raleigh, NC | Staywell Health"/>
-<meta name="twitter:description" content="Membership-based direct primary care and functional medicine in Raleigh, NC, including HRT, TRT, and hormone optimization. Also serving Wake Forest, Cary, Knightdale, Youngsville, and Rolesville."/>
+<meta name="twitter:title" content="Raleigh Primary Care &amp; Functional Medicine | Staywell Health"/>
+<meta name="twitter:description" content="Membership-based direct primary care and functional medicine in Raleigh, NC, including HRT, TRT, and hormone optimization. Book a free meet and greet."/>
 <meta name="twitter:image" content="https://www.staywellforlife.com/images/hero-background.jpg"/>
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
@@ -99,18 +99,27 @@
   .nav-cta:hover{background:var(--olive-deep);color:var(--ivory) !important;}
 
   /* HERO */
+  /* The photo sits on the right and fades into solid olive behind the text. */
   .hero{
     position:relative;
-    min-height:88vh;
+    min-height:min(88vh,780px);
     display:flex;align-items:center;
-    background:linear-gradient(115deg, rgba(36,46,34,0.82), rgba(36,46,34,0.55)), url('images/provider-hallway.jpg');
-    background-size:cover;background-position:center;
+    padding:4rem 0;
+    background:var(--olive-deep);
     color:var(--ivory);
   }
-  .hero-content{max-width:640px;}
+  .hero::before{
+    content:"";position:absolute;top:0;right:0;bottom:0;width:66%;
+    background:url('images/provider-hallway.jpg') 40% top/cover no-repeat;
+    -webkit-mask-image:linear-gradient(90deg, transparent, #000 36%);
+    mask-image:linear-gradient(90deg, transparent, #000 36%);
+    opacity:0.88;
+  }
+  .hero .container{width:100%;position:relative;}
+  .hero-content{max-width:33rem;}
   .hero .eyebrow{color:var(--brass-light);}
   .hero h1{
-    font-size:3.6rem;
+    font-size:4rem;
     line-height:1.08;
     color:#fff;
     margin-bottom:1.5rem;
@@ -119,9 +128,9 @@
   .hero p{
     font-size:1.15rem;
     color:#e4e2d8;
-    max-width:34rem;
+    max-width:32rem;
     margin-bottom:2.3rem;
-    font-weight:300;
+    font-weight:400;
   }
   .hero-buttons{display:flex;gap:1rem;flex-wrap:wrap;}
   .btn-brass{
@@ -148,6 +157,18 @@
     transition:all .25s;
   }
   .btn-outline-light:hover{border-color:#fff;background:rgba(255,255,255,0.08);}
+  .btn-outline-dark{
+    border:1px solid var(--olive-deep);
+    color:var(--olive-deep);
+    padding:0.95rem 2.1rem;
+    font-weight:600;
+    font-size:0.92rem;
+    letter-spacing:0.03em;
+    border-radius:2px;
+    display:inline-block;
+    transition:all .25s;
+  }
+  .btn-outline-dark:hover{background:var(--olive-deep);color:#fff;}
 
   /* SECTION */
   .section{padding:6.5rem 0;}
@@ -179,6 +200,12 @@
   }
   .flagship-list li:first-child{border-top:none;}
   .flagship-list li strong{color:var(--ink);font-weight:600;}
+  .flagship-list li a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--brass);text-underline-offset:4px;}
+  .flagship-list li a:hover{color:var(--brass-text);}
+  .payment-plan{max-width:640px;margin:2.6rem auto 0;text-align:center;}
+  .payment-plan p{text-wrap:balance;}
+  .payment-plan-lead{color:var(--ink);font-weight:600;margin-bottom:1.2rem;}
+  .payment-plan-note{color:var(--ink-soft);font-size:0.85rem;max-width:30rem;margin:0.9rem auto 0;}
 
   /* SPECIALTY GRID */
   .grid-specialty{
@@ -241,7 +268,7 @@
   .price-card .eyebrow{margin-bottom:0.4rem;}
   .price-card h4{font-size:1.5rem;margin-bottom:0.3rem;}
   .price-amt{font-family:'Cormorant Garamond',serif;font-size:2.2rem;color:var(--olive-deep);margin-bottom:1rem;}
-  .price-amt span{font-size:0.95rem;color:var(--ink-soft);font-family:'Inter',sans-serif;}
+  .price-amt span{margin-left:0.35rem;font-size:0.95rem;color:var(--ink-soft);font-family:'Inter',sans-serif;}
   .price-card p.desc{color:var(--ink-soft);font-size:0.92rem;margin-bottom:1.6rem;flex-grow:1;}
   .price-cta{
     text-align:center;padding:0.8rem;border:1px solid var(--olive-deep);
@@ -249,6 +276,20 @@
   }
   .price-card.featured .price-cta{background:var(--olive-deep);color:#fff;}
   .price-cta:hover{opacity:0.85;}
+
+  /* VISIT */
+  .visit{display:grid;grid-template-columns:1.1fr 1fr;gap:4rem;align-items:center;max-width:1100px;margin:0 auto;}
+  .visit-cta h2{font-size:2.4rem;margin-bottom:1rem;}
+  .visit-cta p{color:var(--ink-soft);font-size:1.05rem;max-width:30rem;margin-bottom:1.8rem;}
+  .visit-details{background:#fff;border:1px solid var(--line);padding:2.2rem;display:grid;gap:1.8rem;}
+  .visit-details h3{font-size:1.35rem;margin-bottom:0.5rem;}
+  .visit-details address{font-style:normal;color:var(--ink-soft);margin-bottom:0.5rem;}
+  .visit-details dl > div{display:flex;justify-content:space-between;gap:1rem;padding:0.55rem 0;border-top:1px solid var(--line);font-size:0.94rem;}
+  .visit-details dl > div:first-child{border-top:none;}
+  .visit-details dt{font-weight:600;color:var(--ink);}
+  .visit-details dd{color:var(--ink-soft);text-align:right;white-space:nowrap;}
+  .visit-note{color:var(--ink-soft);font-size:0.88rem;margin-top:0.5rem;}
+  .all-services{text-align:center;margin-top:2rem;}
 
   /* TESTIMONIAL */
   .testimonial{max-width:760px;margin:0 auto;text-align:center;}
@@ -274,7 +315,27 @@
     .hamburger{display:flex;}
     .nav-links{display:none;position:absolute;top:100%;left:0;right:0;background:var(--ivory);flex-direction:column;align-items:flex-start;padding:1.2rem 2rem;gap:1rem;border-bottom:1px solid var(--line);box-shadow:0 8px 16px rgba(0,0,0,0.06);}
     .nav-links.active{display:flex;}
-    .hero h1{font-size:2.5rem;}
+    .hero h1{font-size:2.8rem;}
+    .visit{grid-template-columns:1fr;gap:2.4rem;}
+  }
+  /* On tablets and phones the photo fills the top of the hero and the text sits on solid olive below it. */
+  @media(max-width:1023px){
+    .hero{min-height:0;padding:19rem 0 4rem;}
+    .hero::before{
+      left:0;bottom:auto;width:auto;height:23rem;background-position:50% top;
+      -webkit-mask-image:linear-gradient(180deg, #000 45%, transparent);
+      mask-image:linear-gradient(180deg, #000 45%, transparent);
+    }
+    .hero-content{max-width:38rem;}
+  }
+  @media(max-width:700px){
+    .hero{padding:8.8rem 0 3rem;}
+    .hero::before{height:11.2rem;background-size:auto 19rem;background-position:52% top;}
+    .hero .btn-brass,.hero .btn-outline-light{width:100%;text-align:center;}
+    .hero p{font-size:1.05rem;margin-bottom:1.8rem;}
+    .flagship-body{padding:2rem 1.5rem;}
+    .visit-details{padding:1.8rem 1.3rem;}
+    .visit-details dl > div{font-size:0.88rem;}
   }
   @media(max-width:480px){
     .footer-grid{grid-template-columns:1fr;}
@@ -288,6 +349,7 @@
   .cookie-banner-inner button:hover{background:var(--brass-light);}
   @media(max-width:600px){.cookie-banner-inner{flex-direction:column;align-items:stretch;text-align:center;}}
 </style>
+<link rel="stylesheet" href="css/shared.css"/>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-B3E9RVJR52"></script>
 <script>
@@ -360,7 +422,7 @@ End Meta Pixel Code -->
 <body>
 <nav>
 <div class="nav-inner">
-<div class="nav-mark"><img alt="Staywell Health" class="nav-logo-img" src="images/Logo.png"/></div>
+<a class="nav-mark" href="index.html"><img alt="Staywell Health" class="nav-logo-img" src="images/Logo.png"/></a>
 <button aria-label="Toggle menu" class="hamburger"><span></span><span></span><span></span></button>
 <ul class="nav-links"><li><a data-i18n="homepage.navhome" href="index.html">Home</a></li><li class="dropdown"><a class="dropbtn" data-i18n="homepage.navservices" href="staywell-services.html">Services ›</a>
 <div class="dropdown-content">
@@ -382,18 +444,19 @@ End Meta Pixel Code -->
 </li>
 <li class="lang-toggle" data-lang-toggle=""><a class="lang-active" data-lang-option="en" href="#">EN</a><span class="lang-sep">/</span><a data-lang-option="es" href="#">ES</a></li>
 <li><a class="nav-cta" data-i18n="homepage.navportal" href="https://staywellforlife.hint.com/login/request" target="_blank">Portal</a></li>
+<li><a class="nav-book" data-i18n="nav.book" href="https://staywellforlife.hint.com/booking?appointment-type=appty-fc881b06ab392a22" target="_blank">Free Meet &amp; Greet</a></li>
 </ul>
 </div>
 </nav>
 <section class="hero">
 <div class="container">
 <div class="hero-content">
-<div class="eyebrow" data-i18n="homepage.div10">Regenerative &amp; Functional Wellness Optimization, Raleigh NC</div>
+<div class="eyebrow" data-i18n="homepage.div10">Direct Primary Care &amp; Functional Medicine in Raleigh, NC</div>
 <h1 data-i18n="homepage.h111">Restored from the <em>root up.</em></h1>
 <p data-i18n="homepage.p12">Root-cause, whole-person medicine that uses regenerative therapies, hormone optimization, and longevity protocols to help you feel like yourself again, not just hit a normal lab range.</p>
 <div class="hero-buttons">
-<a class="btn-brass" data-i18n="homepage.a13" href="#membership">Explore Our Programs</a>
-<a class="btn-outline-light" data-i18n="homepage.a14" href="#about">Meet Your Provider</a>
+<a class="btn-brass" data-i18n="homepage.heroBook" href="https://staywellforlife.hint.com/booking?appointment-type=appty-fc881b06ab392a22" target="_blank">Book Free Meet &amp; Greet</a>
+<a class="btn-outline-light" data-i18n="homepage.a13" href="#membership">Explore Our Programs</a>
 </div>
 </div>
 </div>
@@ -402,12 +465,9 @@ End Meta Pixel Code -->
 <div class="container">
 <div class="section-head">
 <div class="eyebrow" data-i18n="homepage.div15">Functional Medicine Programs</div>
-<h2 data-i18n="homepage.h216">Functional Medicine Programs, built around your biology</h2>
+<h2 data-i18n="homepage.h216">Root-cause care, built around your biology</h2>
 <div class="divider"></div>
 <p data-i18n="homepage.p17">Alongside direct primary care memberships, we offer Functional Medicine Programs for patients who want dedicated, root-cause care in a specific area. They are not included in any membership, and no membership is required to enroll.</p>
-<p data-i18n="homepage.pcherry" style="margin-top:0.8rem;color:var(--brass);font-weight:600;">Up to 12 months interest free with Cherry for qualified patients, subject to approval.</p>
-<div style="text-align:center;margin-top:1.2rem;"><a class="btn-brass" data-i18n="homepage.applycherry" href="https://pay.withcherry.com/staywell-health" target="_blank" rel="noopener">Apply for a Payment Plan</a></div>
-<p data-i18n="homepage.cherrysoft" style="text-align:center;color:var(--ink-soft);font-size:0.8rem;margin:0.7rem auto 0;max-width:30rem;">Checking your eligibility takes just a few seconds and is not a hard credit pull, so it will not affect your credit score.</p>
 </div>
 <div class="flagship">
 <div class="flagship-body">
@@ -415,13 +475,19 @@ End Meta Pixel Code -->
 <h3 data-i18n="homepage.h319">A fully managed path to feeling your best</h3>
 <p data-i18n="homepage.p20">Every program is guided by a provider who treats the whole person and looks for the root cause first, building a plan around your biology, not a symptom checklist.</p>
 <ul class="flagship-list">
-<li data-i18n="homepage.li21"><strong>Hormone Optimization</strong>: a deeper dive into your hormones for men and women, starting with functional labs, herbs, supplements, and lifestyle</li>
-<li data-i18n="homepage.li22"><strong>Mycotoxin &amp; Mold Illness Program</strong>: root-cause testing and treatment for mold-related symptoms</li>
-<li data-i18n="homepage.li23"><strong>Female Fertility Program</strong>: a root-cause hormone and metabolic workup</li>
-<li data-i18n="homepage.li24"><strong>Male Fertility Program</strong>: semen analysis, hormone panel, and lifestyle optimization</li>
+<li data-i18n="homepage.li21"><strong><a href="staywell-hormone-optimization.html">Hormone Optimization</a></strong>: a deeper dive into your hormones for men and women, starting with functional labs, herbs, supplements, and lifestyle</li>
+<li data-i18n="homepage.li22"><strong><a href="staywell-mycotoxin-program.html">Mycotoxin &amp; Mold Illness Program</a></strong>: root-cause testing and treatment for mold-related symptoms</li>
+<li data-i18n="homepage.liHpa"><strong><a href="staywell-hpa-axis-program.html">HPA Axis Regulation Program</a></strong>: for stress-related fatigue, wired-but-tired evenings, and poor sleep</li>
+<li data-i18n="homepage.li23"><strong><a href="staywell-female-fertility-program.html">Female Fertility Program</a></strong>: a root-cause hormone and metabolic workup</li>
+<li data-i18n="homepage.li24"><strong><a href="staywell-male-fertility-program.html">Male Fertility Program</a></strong>: semen analysis, hormone panel, and lifestyle optimization</li>
 </ul>
-<a class="btn-brass" data-i18n="homepage.a25" href="staywell-memberships.html" style="width:100%;text-align:center;">See Memberships &amp; Programs</a>
+<a class="btn-brass" data-i18n="homepage.a25" href="staywell-functional-medicine.html" style="width:100%;text-align:center;">Explore Functional Medicine Programs</a>
 </div>
+</div>
+<div class="payment-plan">
+<p class="payment-plan-lead" data-i18n="homepage.pcherry">Up to 12 months interest free with Cherry for qualified patients, subject to approval.</p>
+<a class="btn-outline-dark" data-i18n="homepage.applycherry" href="https://pay.withcherry.com/staywell-health" target="_blank" rel="noopener">Apply for a Payment Plan</a>
+<p class="payment-plan-note" data-i18n="homepage.cherrysoft">Checking your eligibility takes just a few seconds and is not a hard credit pull, so it will not affect your credit score.</p>
 </div>
 </div>
 </section>
@@ -429,7 +495,7 @@ End Meta Pixel Code -->
 <div class="container">
 <div class="section-head">
 <div class="eyebrow" data-i18n="homepage.div26">Areas of Focus</div>
-<h2 data-i18n="homepage.h227">Care built around your biology</h2>
+<h2 data-i18n="homepage.h227">Primary care and ongoing treatment</h2>
 <div class="divider"></div>
 </div>
 <div class="grid-specialty">
@@ -437,19 +503,20 @@ End Meta Pixel Code -->
 <div class="spec-mark"></div>
 <h4 data-i18n="homepage.h428">Direct Primary Care</h4>
 <p data-i18n="homepage.p29">Same-day access, extended visits, and a provider who knows your full history for standard primary care needs.</p>
-<a class="spec-link" data-i18n="homepage.a30" href="staywell-dpc.html">Learn More</a>
+<a class="spec-link" data-i18n="homepage.a30" href="staywell-dpc.html">More about direct primary care</a>
 </div>
 <div class="spec-card">
 <div class="spec-mark"></div>
 <h4 data-i18n="homepage.h431">Gender Affirming Care</h4>
 <p data-i18n="homepage.p32">Affirming, judgment-free hormone therapy management for adults 18 and older.</p>
-<a class="spec-link" data-i18n="homepage.a33" href="staywell-gaht.html">Learn More</a>
+<a class="spec-link" data-i18n="homepage.a33" href="staywell-gaht.html">More about gender affirming care</a>
 </div>
 </div>
 <div class="also-strip">
 <div class="also-item"><a data-i18n="homepage.a37" href="staywell-peptide-therapy.html" style="color:inherit;"><strong>Peptide Therapy</strong>Targeted peptide protocols supporting recovery, metabolism, and weight management goals</a></div>
 <div class="also-item"><a data-i18n="homepage.a37b" href="staywell-longevity.html" style="color:inherit;"><strong>Anti-Aging &amp; Longevity</strong>Proactive, whole-body care focused on healthspan</a></div>
 </div>
+<p class="all-services"><a class="spec-link" data-i18n="homepage.allServices" href="staywell-services.html">See all services</a></p>
 </div>
 </section>
 <section class="section section-olive" id="about">
@@ -480,23 +547,23 @@ End Meta Pixel Code -->
 <h4 data-i18n="homepage.h447">Access Membership</h4>
 <div class="price-amt">$35<span data-i18n="homepage.span48"> /mo starting</span></div>
 <p class="desc" data-i18n="homepage.p49">Lower monthly commitment, pay-as-you-go visits. Includes primary care plus HRT and TRT, weight management, peptides, and longevity care.</p>
-<a class="price-cta" data-i18n="homepage.a50" href="staywell-memberships.html">View Details</a>
+<a class="price-cta" data-i18n="homepage.a50" href="staywell-memberships.html">See Access Membership</a>
 </div>
 <div class="price-card">
 <div class="eyebrow" data-i18n="homepage.div51">Standard</div>
 <h4 data-i18n="homepage.h452">Complete Membership</h4>
 <div class="price-amt">$55<span data-i18n="homepage.span53"> /mo starting</span></div>
 <p class="desc" data-i18n="homepage.p54">Unlimited visits, no per-visit fee. Includes primary care plus HRT and TRT, weight management, peptides, and longevity care.</p>
-<a class="price-cta" data-i18n="homepage.a55" href="staywell-memberships.html">View Details</a>
+<a class="price-cta" data-i18n="homepage.a55" href="staywell-memberships.html">See Complete Membership</a>
 </div>
 <div class="price-card featured">
-<div class="featured-tag">Programs</div>
+<div class="featured-tag" data-i18n="homepage.featuredTag">Programs</div>
 <div class="eyebrow" data-i18n="homepage.div56">No Membership Required</div>
 <h4 data-i18n="homepage.h457">Functional Medicine Programs</h4>
 <div class="price-amt" data-i18n="homepage.span58b" style="font-size:1.3rem;">Starting point varies by program</div>
 <p class="desc" data-i18n="homepage.p59">Hormone Optimization, our Mycotoxin &amp; Mold Illness Program, our HPA Axis Regulation Program, and our Fertility Programs. Not included in any membership, each with its own program fee.</p>
-<p class="desc" data-i18n="homepage.pcherry2" style="color:var(--brass);font-weight:600;">Up to 12 months interest free with Cherry for qualified patients, subject to approval.</p>
-<a class="price-cta" data-i18n="homepage.a60" href="staywell-memberships.html">View Details</a>
+<p class="desc" data-i18n="homepage.pcherry2" style="color:var(--brass-text);font-weight:600;">Up to 12 months interest free with Cherry for qualified patients, subject to approval.</p>
+<a class="price-cta" data-i18n="homepage.a60" href="staywell-functional-medicine.html">See the Programs</a>
 </div>
 </div>
 <p style="text-align:center;margin-top:2.2rem;color:var(--ink-soft);font-size:0.95rem;"><span data-i18n="homepage.pvLine">Not ready for a membership? Pay per visit, starting at $100.</span> <a data-i18n="homepage.pvLink" href="staywell-memberships.html#pay-per-visit" style="color:var(--olive-deep);font-weight:600;border-bottom:1px solid var(--brass);">See per-visit pricing</a></p>
@@ -510,12 +577,43 @@ End Meta Pixel Code -->
 </div>
 </div>
 </section>
+<section class="section" id="visit">
+<div class="container">
+<div class="visit">
+<div class="visit-cta">
+<div class="eyebrow" data-i18n="homepage.visitEyebrow">Not Sure Where to Start?</div>
+<h2 data-i18n="homepage.visitH2">Let's find the right fit</h2>
+<p data-i18n="homepage.visitP">Book a free 15-minute virtual meet and greet to talk through your goals, no membership required to ask.</p>
+<div class="hero-buttons">
+<a class="btn-brass" data-i18n="homepage.heroBook" href="https://staywellforlife.hint.com/booking?appointment-type=appty-fc881b06ab392a22" target="_blank">Book Free Meet &amp; Greet</a>
+<a class="btn-outline-dark" data-i18n="homepage.visitText" href="sms:+19192389555">Text (919) 238-9555</a>
+</div>
+</div>
+<div class="visit-details">
+<div>
+<h3 data-i18n="homepage.visitOffice">Our Office</h3>
+<address>6837 Falls of Neuse Rd, Ste 106<br/>Raleigh, NC 27615</address>
+<a class="spec-link" data-i18n="homepage.visitMap" href="staywell-contact.html">Map and contact details</a>
+</div>
+<div>
+<h3 data-i18n="homepage.visitHours">Office Hours</h3>
+<dl>
+<div><dt data-i18n="contact.span21">Monday – Thursday</dt><dd data-i18n="contact.span22">9:00 AM – 5:00 PM</dd></div>
+<div><dt data-i18n="contact.span23">Friday</dt><dd data-i18n="contact.span24">9:00 AM – 3:00 PM</dd></div>
+<div><dt data-i18n="contact.span25">Saturday &amp; Sunday</dt><dd data-i18n="contact.span26">Closed</dd></div>
+</dl>
+<p class="visit-note" data-i18n="homepage.visitAppt">By appointment only</p>
+</div>
+</div>
+</div>
+</div>
+</section>
 <footer>
 <div class="container">
 <div style="text-align:center;margin-bottom:2.5rem;">
 <div class="nav-mark" style="margin-bottom:1rem;"><img alt="Staywell Health" class="footer-logo-img" src="images/logo-white.png"/></div>
 <p data-i18n="homepage.p63" style="max-width:26rem;margin:0 auto;">Elevated primary and functional care in Raleigh, NC, with real access to your provider and care that goes deeper.</p>
-<p data-i18n="homepage.p63b" style="max-width:30rem;margin:0.6rem auto 0;font-size:0.78rem;color:#8a8a7c;">Proudly serving Raleigh, Wake Forest, Youngsville, Cary, Knightdale, and Rolesville.</p>
+<p data-i18n="homepage.p63b" style="max-width:30rem;margin:0.6rem auto 0;font-size:0.82rem;color:var(--muted-on-dark);">Proudly serving Raleigh, Wake Forest, Youngsville, Cary, Knightdale, and Rolesville.</p>
 </div>
 <div class="footer-grid">
 <div>
@@ -619,7 +717,7 @@ document.querySelectorAll('.nav-links a').forEach(function(a){
                 ctaFontFamily: "Poppins",
                 bodyFontFamily: "Poppins",
                 ctaColor: "#b8925a",
-                ctaTextColor: "#FFFFFF"
+                ctaTextColor: "#242e22"
             }
         }
     }, ["floatingEstimator"]);
