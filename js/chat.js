@@ -103,6 +103,8 @@
     '.swc-foot{padding:.3rem .9rem .6rem;background:#fff;font-size:.7rem;color:#5c6259;display:flex;justify-content:space-between;gap:.6rem;align-items:flex-start;}' +
     '.swc-linkbtn{background:none;border:none;padding:0;font:inherit;font-size:.7rem;color:#242e22;text-decoration:underline;cursor:pointer;white-space:nowrap;}' +
     '@media(max-width:520px){.swc-panel{right:0;bottom:0;width:100vw;max-width:100vw;height:100dvh;max-height:100dvh;border-radius:0;border-width:0;}.swc-launch{right:12px;bottom:12px;}}' +
+    // On phones the button is a round icon, so it does not cover the text beside it. Its label stays for screen readers.
+    '@media(max-width:600px){.swc-launch{width:52px;height:52px;padding:0;justify-content:center;}.swc-launch span{display:none;}}' +
     '@media print{.swc-launch,.swc-panel{display:none!important;}}';
 
   function el(tag, cls, attrs) {
@@ -169,6 +171,7 @@
     els.panel.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(); });
 
     applyLang();
+    document.addEventListener('staywell:langchange', applyLang);
     positionLauncher();
     setInterval(positionLauncher, 1000);
   }

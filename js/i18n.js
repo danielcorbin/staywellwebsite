@@ -18,8 +18,26 @@
 
   const translations = {
     en: {
+      notfound: {
+        title: "Page Not Found | Staywell Health",
+        h1: "We can't find that page",
+        p: "The address may have a typo, or the page may have moved. One of these should help.",
+        home: "Go to the Homepage",
+        services: "Our services",
+        memberships: "Memberships and pricing",
+        blog: "Blog",
+        contact: "Contact us"
+      },
       nav: {
-        allservices: "All Services"
+        allservices: "All Services",
+        book: "Free Meet &amp; Greet"
+      },
+      // Text that appears on every page: the cookie notice and the footer contact details
+      shared: {
+        cookieText: "We use cookies to improve your experience on our site. By continuing to browse, you agree to our <a href=\"staywell-privacy-policy.html\">Privacy Policy</a>.",
+        cookieAccept: "Accept",
+        contactText: "Text (919) 238-9555",
+        contactHours: "<span>Mon–Thu 9 AM–5 PM,</span> <span>Fri 9 AM–3 PM</span><br>By appointment only"
       },
       blog: {
         title: "Blog | The Staywell Perspective",
@@ -192,7 +210,7 @@
       homepage: {
         pvLine: "Not ready for a membership? Pay per visit, starting at $100.",
         pvLink: "See per-visit pricing",
-        title: "Direct Primary Care &amp; Functional Medicine in Raleigh, NC | Staywell Health",
+        title: "Raleigh Primary Care &amp; Functional Medicine | Staywell Health",
         navhome: "Home",
         navservices: "Services ›",
         navmembership: "Membership",
@@ -206,13 +224,13 @@
         a8: "Healthshare Coverage",
         navtrusted: "Trusted Local Resources",
         navportal: "Portal",
-        div10: "Regenerative &amp; Functional Wellness Optimization, Raleigh NC",
+        div10: "Direct Primary Care &amp; Functional Medicine in Raleigh, NC",
         h111: "Restored from the <em>root up.</em>",
         p12: "Root-cause, whole-person medicine that uses regenerative therapies, hormone optimization, and longevity protocols to help you feel like yourself again, not just hit a normal lab range.",
         a13: "Explore Our Programs",
         a14: "Meet Your Provider",
         div15: "Functional Medicine Programs",
-        h216: "Functional Medicine Programs, built around your biology",
+        h216: "Root-cause care, built around your biology",
         p17: "Alongside direct primary care memberships, we offer Functional Medicine Programs for patients who want dedicated, root-cause care in a specific area. They are not included in any membership, and no membership is required to enroll.",
         pcherry: "Up to 12 months interest free with Cherry for qualified patients, subject to approval.",
         applycherry: "Apply for a Payment Plan",
@@ -221,19 +239,19 @@
         div18: "What We Offer",
         h319: "A fully managed path to feeling your best",
         p20: "Every program is guided by a provider who treats the whole person and looks for the root cause first, building a plan around your biology, not a symptom checklist.",
-        li21: "<strong>Hormone Optimization</strong>: a deeper dive into your hormones for men and women, starting with functional labs, herbs, supplements, and lifestyle",
-        li22: "<strong>Mycotoxin &amp; Mold Illness Program</strong>: root-cause testing and treatment for mold-related symptoms",
-        li23: "<strong>Female Fertility Program</strong>: a root-cause hormone and metabolic workup",
-        li24: "<strong>Male Fertility Program</strong>: semen analysis, hormone panel, and lifestyle optimization",
-        a25: "See Memberships &amp; Programs",
+        li21: "<strong><a href=\"staywell-hormone-optimization.html\">Hormone Optimization</a></strong>: a deeper dive into your hormones for men and women, starting with functional labs, herbs, supplements, and lifestyle",
+        li22: "<strong><a href=\"staywell-mycotoxin-program.html\">Mycotoxin &amp; Mold Illness Program</a></strong>: root-cause testing and treatment for mold-related symptoms",
+        li23: "<strong><a href=\"staywell-female-fertility-program.html\">Female Fertility Program</a></strong>: a root-cause hormone and metabolic workup",
+        li24: "<strong><a href=\"staywell-male-fertility-program.html\">Male Fertility Program</a></strong>: semen analysis, hormone panel, and lifestyle optimization",
+        a25: "Explore Functional Medicine Programs",
         div26: "Areas of Focus",
-        h227: "Care built around your biology",
+        h227: "Primary care and ongoing treatment",
         h428: "Direct Primary Care",
         p29: "Same-day access, extended visits, and a provider who knows your full history for standard primary care needs.",
-        a30: "Learn More",
+        a30: "More about direct primary care",
         h431: "Gender Affirming Care",
         p32: "Affirming, judgment-free hormone therapy management for adults 18 and older.",
-        a33: "Learn More",
+        a33: "More about gender affirming care",
         a37: "<strong>Peptide Therapy</strong>Targeted peptide protocols supporting recovery, metabolism, and weight management goals",
         a37b: "<strong>Anti-Aging &amp; Longevity</strong>Proactive, whole-body care focused on healthspan",
         div38: "Your Provider",
@@ -248,18 +266,18 @@
         h447: "Access Membership",
         span48: "/mo starting",
         p49: "Lower monthly commitment, pay-as-you-go visits. Includes primary care plus HRT and TRT, weight management, peptides, and longevity care.",
-        a50: "View Details",
+        a50: "See Access Membership",
         div51: "Standard",
         h452: "Complete Membership",
         span53: "/mo starting",
         p54: "Unlimited visits, no per-visit fee. Includes primary care plus HRT and TRT, weight management, peptides, and longevity care.",
-        a55: "View Details",
+        a55: "See Complete Membership",
         div56: "No Membership Required",
         h457: "Functional Medicine Programs",
         span58: "/mo starting",
         span58b: "Starting point varies by program",
         p59: "Hormone Optimization, our Mycotoxin &amp; Mold Illness Program, our HPA Axis Regulation Program, and our Fertility Programs. Not included in any membership, each with its own program fee.",
-        a60: "View Details",
+        a60: "See the Programs",
         p61: "\"He hears you as a patient, cares, is supportive and inclusive, and treats you like a whole person, not just a number.\"",
         div62: "Sarah C., Family of 6",
         p63: "Elevated primary and functional care in Raleigh, NC, with real access to your provider and care that goes deeper.",
@@ -283,7 +301,19 @@
         a74: "Healthshare Coverage",
         trustedfooter: "Trusted Local Resources",
         p78: "Staywell Health is a safe, affirming space for everyone, regardless of race, ethnicity, religion, age, disability, sexual orientation, gender identity, gender expression, or body size.",
-        div79: "© 2026 Staywell Health, PLLC. All rights reserved."
+        div79: "© 2026 Staywell Health, PLLC. All rights reserved.",
+        heroBook: "Book Free Meet &amp; Greet",
+        liHpa: "<strong><a href=\"staywell-hpa-axis-program.html\">HPA Axis Regulation Program</a></strong>: for stress-related fatigue, wired-but-tired evenings, and poor sleep",
+        allServices: "See all services",
+        featuredTag: "Programs",
+        visitEyebrow: "Not Sure Where to Start?",
+        visitH2: "Let's find the right fit",
+        visitP: "Book a free 15-minute virtual meet and greet to talk through your goals, no membership required to ask.",
+        visitText: "Text (919) 238-9555",
+        visitOffice: "Our Office",
+        visitMap: "Map and contact details",
+        visitHours: "Office Hours",
+        visitAppt: "By appointment only"
       },
       about: {
         title: "About Dr. Daniel Corbin, DNP | Staywell Health Raleigh, NC",
@@ -675,7 +705,9 @@
         k64: "Healthshare Coverage",
         trustedfooter: "Trusted Local Resources",
         k65: "Staywell Health is a safe, affirming space for everyone, regardless of race, ethnicity, religion, age, disability, sexual orientation, gender identity, gender expression, or body size.",
-        k66: "© 2026 Staywell Health, PLLC. All rights reserved."
+        k66: "© 2026 Staywell Health, PLLC. All rights reserved.",
+        tyH: "Thank You!",
+        tyP: "Your message has been sent successfully. We'll get back to you soon!"
       },
       dpc: {
         title: "Direct Primary Care in Raleigh, NC | Staywell Health",
@@ -751,7 +783,20 @@
         a57: "Healthshare Coverage",
         trustedfooter: "Trusted Local Resources",
         p58: "Staywell Health is a safe, affirming space for everyone, regardless of race, ethnicity, religion, age, disability, sexual orientation, gender identity, gender expression, or body size.",
-        div59: "© 2026 Staywell Health, PLLC. All rights reserved."
+        div59: "© 2026 Staywell Health, PLLC. All rights reserved.",
+        heroArea: "Serving Raleigh, Wake Forest, Youngsville, Cary, Knightdale, Rolesville, and surrounding areas.",
+        heroProvider: "Led by Dr. Daniel Corbin, a nurse practitioner with over a decade of family medicine experience.",
+        heroPrice: "Memberships start at $35 per month.",
+        heroNote: "Free. No commitment. Meet your provider by video before you decide.",
+        examsText: "Thorough annual wellness exams and preventive screenings.",
+        chronicTitle: "Chronic Care Management",
+        chronicText: "Ongoing care for long-term health needs, with a focus on lifestyle and prevention.",
+        emotionalTitle: "Emotional Well-Being",
+        emotionalText: "Supportive, whole-person care that includes stress and well-being check-ins, with referrals when needed.",
+        everydayTitle: "Everyday Health Needs",
+        everydayText: "Care for common illnesses and injuries, including sutures and minor in-office skin procedures.",
+        wholeText: "Care that looks at the whole person: nutrition, movement, stress, and sleep.",
+        meetBtn: "Book a Free 15-Min Virtual Meet &amp; Greet"
       },
       faq: {
         pvQ: "Do I have to join a membership to be seen?",
@@ -898,7 +943,7 @@
         h111: "Root-cause care for your whole health picture",
         p12: "Functional medicine looks past a normal lab range to find out why you don't feel normal, using thorough lab work and a whole-person view to get to what's actually driving your symptoms.",
         p12b: "Serving Raleigh, Wake Forest, Youngsville, Cary, Knightdale, and Rolesville.",
-        a13: "Join Now",
+        a13: "Book Free Meet &amp; Greet",
         a14: "Explore Our Approach",
         div15: "How It Works",
         p16: "Functional medicine isn't a single add-on visit, it's delivered through dedicated Functional Medicine Programs like Hormone Optimization, our Mycotoxin &amp; Mold Illness Program, our HPA Axis Regulation Program, and our Fertility Programs. Each one is priced once and covers everything you need to see it through: your consultations, comprehensive and specialty lab testing, and your core supplement protocol for as long as you're in the program. These programs are not included in any membership, and you don't need a membership to enroll. Every Staywell membership, whether Access Membership or Complete Membership, also brings integrative, functional touches into your everyday primary care, along with standard HRT and TRT, weight management, and peptide therapy.",
@@ -939,16 +984,16 @@
         p102: "Hormone Optimization, our Mycotoxin &amp; Mold Illness Program, our HPA Axis Regulation Program, and our Fertility Programs are dedicated Functional Medicine Programs, and none are included in any membership. Each one is priced once and covers your consultations, comprehensive and specialty lab testing, and your core supplement protocol for the full length of your program, so you know exactly what you're getting, and what's already paid for, before you enroll. You do not need an Access or Complete Membership to enroll, though we recommend pairing one alongside your program for everyday primary care. Complete members receive a discounted program price.",
         h4103: "Hormone Optimization",
         p104: "A deeper dive into your hormones for men and women. Comprehensive functional labs, then a plan that starts with herbs, supplements, and lifestyle, with bioidentical hormone therapy added only if you need it. Your comprehensive hormone panel and core supplement protocol are covered for as long as you're in the program.",
-        a105: "Learn More",
+        a105: "About hormone optimization",
         h4106: "Mycotoxin &amp; Mold Illness Program",
         p107: "Get real answers for fatigue, brain fog, or sinus symptoms that trace back to mold or water-damage exposure. Root-cause testing and a guided detox and recovery protocol, including your urine MycoTOX Profile and core supplements, are covered for the full 6 months.",
-        a108: "Learn More",
+        a108: "About the mold illness program",
         h4109: "Female Fertility Program",
         p110: "Give your body the strongest possible foundation for conception with a root-cause hormone and metabolic workup for irregular cycles, PCOS, or unexplained infertility. Comprehensive lab testing and your core supplement protocol are covered for the full 6 months.",
-        a111: "Learn More",
+        a111: "About female fertility",
         h4112: "Male Fertility Program",
         p113: "Get a clear picture of your fertility and a plan to improve it, built on semen analysis, a comprehensive male hormone panel, and individualized nutrient and lifestyle support. Your core supplement protocol is covered for the full 3 months, with a discounted rate for couples pairing it with our Female Fertility Program.",
-        a114: "Learn More",
+        a114: "About male fertility",
         p116: "Nothing extra to buy before you start, and nothing more to buy along the way: every program price already covers your consultations, comprehensive and specialty lab testing, and your core supplement protocol for the full length of your program. The only added cost down the road is further individualized supplements recommended based on your results, available at 20% off retail.",
         p115: "Enroll in more than one Functional Medicine Program and get 20% off the lower-priced program(s).",
         pcherry: "Staywell Health offers up to 12 months interest free through Cherry for qualified patients on our Mycotoxin and Fertility Programs. Longer payment plans are also available, with monthly payments as low as $61.05/mo. Monthly amounts are estimates and subject to approval.",
@@ -982,10 +1027,15 @@
         a91: "Healthshare Coverage",
         trustedfooter: "Trusted Local Resources",
         p92: "Staywell Health is a safe, affirming space for everyone, regardless of race, ethnicity, religion, age, disability, sexual orientation, gender identity, gender expression, or body size.",
-        div93: "© 2026 Staywell Health, PLLC. All rights reserved."
+        div93: "© 2026 Staywell Health, PLLC. All rights reserved.",
+        h4hpa: "HPA Axis Regulation Program",
+        phpa: "Rule out medical causes, then rebuild your rhythm. A root-cause program for HPA axis dysfunction, sometimes called adrenal fatigue: stress-related fatigue, wired-but-tired evenings, and poor sleep, built on a safety screen, a baseline lab panel, a stepwise foundation phase, and targeted nutrient support. Your core supplements are covered for the full 3 months.",
+        ahpa: "About the HPA axis program",
+        h4unsure: "Not sure which program is right for you?",
+        punsure: "Every program starts with a free, brief 15-minute consultation to confirm the right fit and answer your questions, with no obligation to enroll."
       },
       gaht: {
-        k1: "Gender-Affirming Hormone Therapy in Raleigh, NC | Staywell Health",
+        k1: "Gender-Affirming Hormone Therapy, Raleigh | Staywell Health",
         navhome: "Home",
         navservices: "Services ›",
         navmembership: "Membership",
@@ -1061,7 +1111,15 @@
         k64: "Healthshare Coverage",
         trustedfooter: "Trusted Local Resources",
         k65: "Staywell Health is a safe, affirming space for everyone, regardless of race, ethnicity, religion, age, disability, sexual orientation, gender identity, gender expression, or body size.",
-        k66: "© 2026 Staywell Health, PLLC. All rights reserved."
+        k66: "© 2026 Staywell Health, PLLC. All rights reserved.",
+        detL1: "Age Requirement",
+        detV1: "GAHT membership is for adults 18 and older",
+        detL2: "Scope of Care",
+        detV2: "The standalone membership does not include primary care services",
+        detL3: "Medication Billing",
+        detV3: "Billed separately from membership; insurance can be used if you have coverage",
+        detL4: "Want Both?",
+        detV4: "Enroll in Access or Complete instead, GAHT is included at no extra cost"
       },
       healthshare: {
         title: "Healthshare Coverage | Staywell Health Raleigh, NC",
@@ -1184,7 +1242,7 @@
       "hormone-optimization": {
         fmDisc: "Functional medicine care is provided by Daniel Corbin, DNP, APRN, FNP-C, who is currently pursuing functional medicine certification.",
         pStd: "Looking for standard HRT or TRT without the full functional workup? Hormone replacement therapy is included with every Access and Complete Membership, and is also available pay per visit. Medications and labs are billed separately. <a href=\"staywell-memberships.html#whats-included\" style=\"color:var(--olive-deep);font-weight:600;border-bottom:1px solid var(--brass);\">See what each membership includes &#8594;</a>",
-        title: "Functional Hormone Optimization for Men &amp; Women in Raleigh, NC | Staywell Health",
+        title: "Hormone Optimization in Raleigh, NC | Staywell Health",
         navhome: "Home",
         navservices: "Services ›",
         navmembership: "Membership",
@@ -1582,7 +1640,7 @@
         div10: "Memberships",
         h111: "Choose the level of care that fits",
         p12: "Honest, upfront pricing, no insurance hassles. Every membership includes direct access to your provider.",
-        div13: "Three Ways to Join",
+        div13: "Access or Complete",
         h214: "Find your membership",
         div15: "Entry",
         h316: "Access Membership",
@@ -1776,7 +1834,12 @@
         a83: "Healthshare Coverage",
         trustedfooter: "Trusted Local Resources",
         p84: "Staywell Health is a safe, affirming space for everyone, regardless of race, ethnicity, religion, age, disability, sexual orientation, gender identity, gender expression, or body size.",
-        div85: "© 2026 Staywell Health, PLLC. All rights reserved."
+        div85: "© 2026 Staywell Health, PLLC. All rights reserved.",
+        tagGh: "GH Secretagogue",
+        tagCell: "Cellular Energy",
+        tagRepair: "Repair &amp; Recovery",
+        tagTissue: "Tissue Healing",
+        tagWeight: "Weight Management"
       },
       "pricing-details": {
         pvEyebrow: "Pay Per Visit",
@@ -1842,7 +1905,22 @@
         a52: "Healthshare Coverage",
         trustedfooter: "Trusted Local Resources",
         p53: "Staywell Health is a safe, affirming space for everyone, regardless of race, ethnicity, religion, age, disability, sexual orientation, gender identity, gender expression, or body size.",
-        div54: "© 2026 Staywell Health, PLLC. All rights reserved."
+        div54: "© 2026 Staywell Health, PLLC. All rights reserved.",
+        colAge: "Age Group",
+        colType: "Membership Type",
+        colVisit: "Visit Type",
+        colFee: "Fee",
+        colRate: "Monthly Rate",
+        vVirtual: "Virtual visit (30 min)",
+        vInPerson: "In-person acute or chronic follow-up visit (45 min)",
+        vPhysical: "Annual physical (60 min)",
+        vFm: "Functional medicine consultation (90 min)",
+        regL: "Registration Fee",
+        regV: "$50 per person, $100 maximum per family, applies to every membership tier",
+        payL: "Accepted Payment",
+        payV: "ACH, debit, credit, and CareCredit",
+        comL: "Commitment",
+        comV: "No contract required, cancel anytime"
       },
       "policies": {
         title: "Practice Policies | Staywell Health",
@@ -2047,7 +2125,7 @@
         k66: "© 2026 Staywell Health, PLLC. All rights reserved."
       },
       services: {
-        ahrt: "Learn More",
+        ahrt: "More about HRT &amp; TRT",
         phrt: "Bioidentical hormone replacement therapy for women and testosterone replacement therapy for men, managed with regular labs and follow-up.",
         h4hrt: "HRT &amp; TRT",
         title: "Our Services | Staywell Health Raleigh, NC",
@@ -2081,22 +2159,22 @@
         a24: "Learn More",
         h425: "Peptide Therapy",
         p26: "Peptides folded into whatever plan already fits you, recovery, hormones, or weight management.",
-        a27: "Learn More",
+        a27: "More about peptide therapy",
         h428: "Anti-Aging &amp; Longevity",
         p29: "Proactive, whole-body care focused on staying well for as long as possible, not just treating what's already gone wrong.",
-        a30: "Learn More",
+        a30: "More about longevity care",
         h431: "Direct Primary Care",
         p32: "Same-day access, extended visits, and a provider who knows your full history for standard primary care needs.",
-        a33: "Learn More",
+        a33: "More about direct primary care",
         h4mwl: "Medical Weight Loss",
         pmwl: "Clinician-guided weight loss protocols, built around your biology and monitored as you go.",
-        amwl: "Learn More",
+        amwl: "More about weight loss",
         h4aes: "Aesthetics",
         paes: "Xeomin treatment for smoothing fine lines and wrinkles, delivered by a provider who already knows you.",
-        aaes: "Learn More",
+        aaes: "More about aesthetics",
         h4gaht: "Gender Affirming Care",
         pgaht: "Affirming hormone therapy management for adults 18 and older, on its own or as part of your membership.",
-        agaht: "Learn More",
+        agaht: "More about gender affirming care",
         h4myco: "Mycotoxin &amp; Mold Illness Program",
         pmyco: "A Functional Medicine Program for patients whose symptoms may trace back to mold or water-damage exposure.",
         amyco: "Learn More",
@@ -2137,17 +2215,41 @@
         a53: "Healthshare Coverage",
         trustedfooter: "Trusted Local Resources",
         p54: "Staywell Health is a safe, affirming space for everyone, regardless of race, ethnicity, religion, age, disability, sexual orientation, gender identity, gender expression, or body size.",
-        div55: "© 2026 Staywell Health, PLLC. All rights reserved."
+        div55: "© 2026 Staywell Health, PLLC. All rights reserved.",
+        tagHrt: "Hormone Care",
+        tagPep: "Targeted Protocols",
+        tagLon: "Healthspan",
+        tagDpc: "Everyday Care",
+        tagMwl: "Individualized",
+        tagAes: "Refined Care",
+        tagGaht: "Affirming Care"
       }
     },
     es: {
+      notfound: {
+        title: "Página No Encontrada | Staywell Health",
+        h1: "No encontramos esa página",
+        p: "Es posible que la dirección tenga un error o que la página se haya movido. Estos enlaces pueden ayudarte.",
+        home: "Ir a la Página de Inicio",
+        services: "Nuestros servicios",
+        memberships: "Membresías y precios",
+        blog: "Blog",
+        contact: "Contáctanos"
+      },
       nav: {
-        allservices: "Todos los Servicios"
+        allservices: "Todos los Servicios",
+        book: "Encuentro Gratuito"
+      },
+      shared: {
+        cookieText: "Usamos cookies para mejorar tu experiencia en nuestro sitio. Al continuar navegando, aceptas nuestra <a href=\"staywell-privacy-policy.html\">Política de Privacidad</a>.",
+        cookieAccept: "Aceptar",
+        contactText: "Mensaje de texto: (919) 238-9555",
+        contactHours: "<span>Lun–Jue 9 AM–5 PM,</span> <span>Vie 9 AM–3 PM</span><br>Solo con cita previa"
       },
       homepage: {
         pvLine: "¿Aún no estás listo para una membresía? Paga por visita, desde $100.",
         pvLink: "Ver precios por visita",
-        title: "Atención Primaria Directa y Medicina Funcional en Raleigh, NC | Staywell Health",
+        title: "Atención Primaria y Medicina Funcional en Raleigh | Staywell Health",
         navhome: "Inicio",
         navservices: "Servicios ›",
         navmembership: "Membresía",
@@ -2161,13 +2263,13 @@
         a8: "Cobertura Healthshare",
         navtrusted: "Recursos Locales de Confianza",
         navportal: "Portal",
-        div10: "Optimización Regenerativa y de Bienestar Funcional, Raleigh NC",
+        div10: "Atención Primaria Directa y Medicina Funcional en Raleigh, NC",
         h111: "Restaurado desde <em>la raíz.</em>",
         p12: "Medicina de causa raíz y de la persona completa que usa terapias regenerativas, optimización hormonal y protocolos de longevidad para ayudarte a sentirte tú de nuevo, no solo alcanzar un rango normal de laboratorio.",
         a13: "Explora Nuestros Programas",
         a14: "Conoce a Tu Doctor",
         div15: "Programas de Medicina Funcional",
-        h216: "Programas de Medicina Funcional, construidos alrededor de tu biología",
+        h216: "Atención de causa raíz, construida alrededor de tu biología",
         p17: "Además de las membresías de atención primaria directa, ofrecemos Programas de Medicina Funcional para pacientes que quieren atención dedicada y de causa raíz en un área específica. No están incluidos en ninguna membresía, y no se requiere membresía para inscribirse.",
         pcherry: "Hasta 12 meses sin intereses con Cherry para pacientes calificados, sujeto a aprobación.",
         applycherry: "Solicitar un Plan de Pago",
@@ -2176,19 +2278,19 @@
         div18: "Qué Ofrecemos",
         h319: "Un camino totalmente guiado para sentirte mejor que nunca",
         p20: "Cada programa está guiado por un doctor que trata a la persona completa y busca primero la causa raíz, construyendo un plan alrededor de tu biología, no de una lista de síntomas.",
-        li21: "<strong>Optimización Hormonal</strong>: una exploración más profunda de tus hormonas para hombres y mujeres, comenzando con laboratorios funcionales, hierbas, suplementos y estilo de vida",
-        li22: "<strong>Programa de Micotoxinas y Moho</strong>: pruebas y tratamiento de causa raíz para síntomas relacionados con el moho",
-        li23: "<strong>Programa de Fertilidad Femenina</strong>: una evaluación hormonal y metabólica de causa raíz",
-        li24: "<strong>Programa de Fertilidad Masculina</strong>: análisis de semen, panel hormonal y optimización del estilo de vida",
-        a25: "Ver Membresías y Programas",
+        li21: "<strong><a href=\"staywell-hormone-optimization.html\">Optimización Hormonal</a></strong>: una exploración más profunda de tus hormonas para hombres y mujeres, comenzando con laboratorios funcionales, hierbas, suplementos y estilo de vida",
+        li22: "<strong><a href=\"staywell-mycotoxin-program.html\">Programa de Micotoxinas y Moho</a></strong>: pruebas y tratamiento de causa raíz para síntomas relacionados con el moho",
+        li23: "<strong><a href=\"staywell-female-fertility-program.html\">Programa de Fertilidad Femenina</a></strong>: una evaluación hormonal y metabólica de causa raíz",
+        li24: "<strong><a href=\"staywell-male-fertility-program.html\">Programa de Fertilidad Masculina</a></strong>: análisis de semen, panel hormonal y optimización del estilo de vida",
+        a25: "Explorar Programas de Medicina Funcional",
         div26: "Áreas de Enfoque",
-        h227: "Atención construida alrededor de tu biología",
+        h227: "Atención primaria y tratamiento continuo",
         h428: "Atención Primaria Directa",
         p29: "Acceso el mismo día, visitas extendidas y un doctor que conoce tu historial completo para necesidades de atención primaria estándar.",
-        a30: "Aprender Más",
+        a30: "Más sobre atención primaria directa",
         h431: "Atención Afirmativa de Género",
         p32: "Manejo de terapia hormonal afirmativa, libre de juicios, para adultos de 18 años en adelante.",
-        a33: "Aprender Más",
+        a33: "Más sobre atención afirmativa de género",
         a37: "<strong>Terapia de Péptidos</strong>Protocolos dirigidos de péptidos que apoyan la recuperación, el metabolismo y los objetivos de control de peso",
         a37b: "<strong>Anti-Envejecimiento y Longevidad</strong>Atención proactiva de todo el cuerpo enfocada en la duración de tu salud",
         div38: "Tu Doctor",
@@ -2203,18 +2305,18 @@
         h447: "Membresía Access",
         span48: "/mes desde",
         p49: "Compromiso mensual más bajo, visitas de pago por consulta. Incluye atención primaria más HRT y TRT, control de peso, péptidos y atención de longevidad.",
-        a50: "Ver Detalles",
+        a50: "Ver Membresía Access",
         div51: "Estándar",
         h452: "Membresía Complete",
         span53: "/mes desde",
         p54: "Visitas ilimitadas, sin tarifa por visita. Incluye atención primaria más HRT y TRT, control de peso, péptidos y atención de longevidad.",
-        a55: "Ver Detalles",
+        a55: "Ver Membresía Complete",
         div56: "No Se Requiere Membresía",
         h457: "Programas de Medicina Funcional",
         span58: "/mes desde",
         span58b: "El punto de partida varía según el programa",
         p59: "Optimización Hormonal, nuestro Programa de Micotoxinas y Moho, nuestro Programa de Regulación del Eje HPA y nuestros Programas de Fertilidad. No incluidos en ninguna membresía, cada uno con su propia tarifa de programa.",
-        a60: "Ver Detalles",
+        a60: "Ver los Programas",
         p61: "\"Te escucha como paciente, se preocupa, es solidario e incluyente, y te trata como una persona completa, no solo un número.\"",
         div62: "Sarah C., Familia de 6",
         p63: "Atención primaria y funcional de alto nivel en Raleigh, NC, con acceso real a tu doctor y una atención que va más profundo.",
@@ -2238,7 +2340,19 @@
         a74: "Cobertura Healthshare",
         trustedfooter: "Recursos Locales de Confianza",
         p78: "Staywell Health es un espacio seguro e incluyente para todos, sin importar raza, etnia, religión, edad, discapacidad, orientación sexual, identidad de género, expresión de género o tamaño corporal.",
-        div79: "© 2026 Staywell Health, PLLC. Todos los derechos reservados."
+        div79: "© 2026 Staywell Health, PLLC. Todos los derechos reservados.",
+        heroBook: "Reservar Encuentro Gratuito",
+        liHpa: "<strong><a href=\"staywell-hpa-axis-program.html\">Programa de Regulación del Eje HPA</a></strong>: para la fatiga relacionada con el estrés, las noches de cansancio sin poder relajarte y el mal sueño",
+        allServices: "Ver todos los servicios",
+        featuredTag: "Programas",
+        visitEyebrow: "¿No Estás Seguro por Dónde Empezar?",
+        visitH2: "Encontremos la opción correcta",
+        visitP: "Reserva un encuentro virtual gratuito de 15 minutos para hablar sobre tus objetivos, no se necesita membresía para preguntar.",
+        visitText: "Mensaje de texto: (919) 238-9555",
+        visitOffice: "Nuestra Oficina",
+        visitMap: "Mapa y datos de contacto",
+        visitHours: "Horario de Oficina",
+        visitAppt: "Solo con cita previa"
       },
       about: {
         title: "Acerca del Dr. Daniel Corbin, DNP | Staywell Health Raleigh, NC",
@@ -2447,7 +2561,7 @@
         div56: "© 2026 Staywell Health, PLLC. Todos los derechos reservados."
       },
       services: {
-        ahrt: "Más Información",
+        ahrt: "Más sobre HRT y TRT",
         phrt: "Terapia de reemplazo hormonal bioidéntica para mujeres y terapia de reemplazo de testosterona para hombres, manejada con laboratorios y seguimiento regulares.",
         h4hrt: "HRT y TRT",
         title: "Nuestros Servicios | Staywell Health Raleigh, NC",
@@ -2481,22 +2595,22 @@
         a24: "Aprender Más",
         h425: "Terapia de Péptidos",
         p26: "Péptidos integrados en el plan que ya se ajusta a ti, recuperación, hormonas o control de peso.",
-        a27: "Aprender Más",
+        a27: "Más sobre terapia de péptidos",
         h428: "Anti-Envejecimiento y Longevidad",
         p29: "Atención proactiva de todo el cuerpo enfocada en mantenerte bien por el mayor tiempo posible, no solo en tratar lo que ya salió mal.",
-        a30: "Aprender Más",
+        a30: "Más sobre longevidad",
         h431: "Atención Primaria Directa",
         p32: "Acceso el mismo día, visitas extendidas y un doctor que conoce tu historial completo para necesidades de atención primaria estándar.",
-        a33: "Aprender Más",
+        a33: "Más sobre atención primaria directa",
         h4mwl: "Pérdida de Peso Médica",
         pmwl: "Protocolos de pérdida de peso guiados por un clínico, construidos alrededor de tu biología y monitoreados en el camino.",
-        amwl: "Aprender Más",
+        amwl: "Más sobre pérdida de peso",
         h4aes: "Estética",
         paes: "Tratamiento con Xeomin para suavizar líneas finas y arrugas, aplicado por un doctor que ya te conoce.",
-        aaes: "Aprender Más",
+        aaes: "Más sobre estética",
         h4gaht: "Atención Afirmativa de Género",
         pgaht: "Manejo de terapia hormonal afirmativa para adultos de 18 años en adelante, por sí sola o como parte de tu membresía.",
-        agaht: "Aprender Más",
+        agaht: "Más sobre atención afirmativa de género",
         h4myco: "Programa de Micotoxinas y Moho",
         pmyco: "Un Programa de Medicina Funcional para pacientes cuyos síntomas puedan estar relacionados con exposición a moho o daño por agua.",
         amyco: "Aprender Más",
@@ -2537,7 +2651,14 @@
         a53: "Cobertura Healthshare",
         trustedfooter: "Recursos Locales de Confianza",
         p54: "Staywell Health es un espacio seguro e incluyente para todos, sin importar raza, etnia, religión, edad, discapacidad, orientación sexual, identidad de género, expresión de género o tamaño corporal.",
-        div55: "© 2026 Staywell Health, PLLC. Todos los derechos reservados."
+        div55: "© 2026 Staywell Health, PLLC. Todos los derechos reservados.",
+        tagHrt: "Atención Hormonal",
+        tagPep: "Protocolos Específicos",
+        tagLon: "Años de Vida Saludable",
+        tagDpc: "Atención Cotidiana",
+        tagMwl: "Individualizado",
+        tagAes: "Atención Refinada",
+        tagGaht: "Atención Afirmativa"
       },
       memberships: {
         wiFoot: "¿No estás seguro de si necesitas terapia hormonal estándar u Optimización Hormonal? La HRT y la TRT estándar están incluidas con la membresía. La Optimización Hormonal es una exploración más profunda con laboratorios funcionales que comienza con hierbas, suplementos y cambios de estilo de vida, y agrega terapia hormonal solo si la necesitas.",
@@ -2615,7 +2736,7 @@
         div10: "Membresías",
         h111: "Elige el nivel de atención que se ajusta a ti",
         p12: "Precios honestos y transparentes, sin complicaciones de seguros. Cada membresía incluye acceso directo a tu doctor.",
-        div13: "Tres Formas de Unirte",
+        div13: "Access o Complete",
         h214: "Encuentra tu membresía",
         div15: "Inicial",
         h316: "Membresía Access",
@@ -2784,7 +2905,20 @@
         a57: "Cobertura Healthshare",
         trustedfooter: "Recursos Locales de Confianza",
         p58: "Staywell Health es un espacio seguro e incluyente para todos, sin importar raza, etnia, religión, edad, discapacidad, orientación sexual, identidad de género, expresión de género o tamaño corporal.",
-        div59: "© 2026 Staywell Health, PLLC. Todos los derechos reservados."
+        div59: "© 2026 Staywell Health, PLLC. Todos los derechos reservados.",
+        heroArea: "Servimos a Raleigh, Wake Forest, Youngsville, Cary, Knightdale, Rolesville y zonas cercanas.",
+        heroProvider: "Bajo la dirección del Dr. Daniel Corbin, enfermero practicante con más de una década de experiencia en medicina familiar.",
+        heroPrice: "Las membresías comienzan en $35 al mes.",
+        heroNote: "Gratis. Sin compromiso. Conoce a tu doctor por video antes de decidir.",
+        examsText: "Exámenes anuales de bienestar exhaustivos y evaluaciones preventivas.",
+        chronicTitle: "Manejo de la Atención Crónica",
+        chronicText: "Atención continua para necesidades de salud a largo plazo, con un enfoque en el estilo de vida y la prevención.",
+        emotionalTitle: "Bienestar Emocional",
+        emotionalText: "Atención de apoyo para la persona completa, que incluye seguimiento del estrés y del bienestar, con referencias cuando sea necesario.",
+        everydayTitle: "Necesidades de Salud Cotidianas",
+        everydayText: "Atención para enfermedades y lesiones comunes, incluyendo suturas y procedimientos menores de la piel en el consultorio.",
+        wholeText: "Atención que considera a la persona completa: nutrición, movimiento, estrés y sueño.",
+        meetBtn: "Reserva un Encuentro Virtual Gratuito de 15 Min"
       },
       contact: {
         title: "Contáctanos | Staywell Health Raleigh, NC",
@@ -2862,7 +2996,9 @@
         k64: "Cobertura Healthshare",
         trustedfooter: "Recursos Locales de Confianza",
         k65: "Staywell Health es un espacio seguro e incluyente para todos, sin importar raza, etnia, religión, edad, discapacidad, orientación sexual, identidad de género, expresión de género o tamaño corporal.",
-        k66: "© 2026 Staywell Health, PLLC. Todos los derechos reservados."
+        k66: "© 2026 Staywell Health, PLLC. Todos los derechos reservados.",
+        tyH: "¡Gracias!",
+        tyP: "Tu mensaje se envió correctamente. ¡Te responderemos pronto!"
       },
       faq: {
         pvQ: "¿Tengo que unirme a una membresía para ser atendido?",
@@ -2986,7 +3122,7 @@
         k95: "© 2026 Staywell Health, PLLC. Todos los derechos reservados."
       },
       gaht: {
-        k1: "Terapia Hormonal Afirmativa de Género en Raleigh, NC | Staywell Health",
+        k1: "Terapia Hormonal Afirmativa de Género, Raleigh | Staywell Health",
         navhome: "Inicio",
         navservices: "Servicios ›",
         navmembership: "Membresía",
@@ -3062,12 +3198,20 @@
         k64: "Cobertura Healthshare",
         trustedfooter: "Recursos Locales de Confianza",
         k65: "Staywell Health es un espacio seguro e incluyente para todos, sin importar raza, etnia, religión, edad, discapacidad, orientación sexual, identidad de género, expresión de género o tamaño corporal.",
-        k66: "© 2026 Staywell Health, PLLC. Todos los derechos reservados."
+        k66: "© 2026 Staywell Health, PLLC. Todos los derechos reservados.",
+        detL1: "Requisito de Edad",
+        detV1: "La membresía GAHT es para adultos de 18 años en adelante",
+        detL2: "Alcance de la Atención",
+        detV2: "La membresía independiente no incluye servicios de atención primaria",
+        detL3: "Facturación de Medicamentos",
+        detV3: "Se facturan por separado de la membresía; puedes usar tu seguro si tienes cobertura",
+        detL4: "¿Quieres Ambos?",
+        detV4: "Inscríbete en Access o Complete en su lugar; GAHT está incluido sin costo adicional"
       },
       "hormone-optimization": {
         fmDisc: "La atención de medicina funcional está a cargo de Daniel Corbin, DNP, APRN, FNP-C, quien actualmente está cursando la certificación en medicina funcional.",
         pStd: "¿Buscas HRT o TRT estándar sin el estudio funcional completo? La terapia de reemplazo hormonal está incluida con toda membresía Access y Complete, y también está disponible pagando por visita. Los medicamentos y los laboratorios se facturan por separado. <a href=\"staywell-memberships.html#whats-included\" style=\"color:var(--olive-deep);font-weight:600;border-bottom:1px solid var(--brass);\">Consulta qué incluye cada membresía &#8594;</a>",
-        title: "Optimización Hormonal Funcional para Hombres y Mujeres en Raleigh, NC | Staywell Health",
+        title: "Optimización Hormonal en Raleigh, NC | Staywell Health",
         navhome: "Inicio",
         navservices: "Servicios ›",
         navmembership: "Membresía",
@@ -3381,7 +3525,12 @@
         a83: "Cobertura Healthshare",
         trustedfooter: "Recursos Locales de Confianza",
         p84: "Staywell Health es un espacio seguro e incluyente para todos, sin importar raza, etnia, religión, edad, discapacidad, orientación sexual, identidad de género, expresión de género o tamaño corporal.",
-        div85: "© 2026 Staywell Health, PLLC. Todos los derechos reservados."
+        div85: "© 2026 Staywell Health, PLLC. Todos los derechos reservados.",
+        tagGh: "Secretagogo de GH",
+        tagCell: "Energía Celular",
+        tagRepair: "Reparación y Recuperación",
+        tagTissue: "Curación de Tejidos",
+        tagWeight: "Control de Peso"
       },
       "medical-weight-loss": {
         title: "Pérdida de Peso Médica en Raleigh, NC | Staywell Health",
@@ -3622,7 +3771,7 @@
         h111: "Atención de causa raíz para tu panorama de salud completo",
         p12: "La medicina funcional va más allá de un rango normal de laboratorio para descubrir por qué no te sientes normal, usando análisis de laboratorio exhaustivos y una visión de la persona completa para llegar a lo que realmente está causando tus síntomas.",
         p12b: "Servimos a Raleigh, Wake Forest, Youngsville, Cary, Knightdale, y Rolesville.",
-        a13: "Únete Ahora",
+        a13: "Reservar Encuentro Gratuito",
         a14: "Explora Nuestro Enfoque",
         div15: "Cómo Funciona",
         p16: "La medicina funcional no es una consulta adicional aislada, se entrega a través de Programas de Medicina Funcional dedicados como la Optimización Hormonal, nuestro Programa de Micotoxinas y Moho, nuestro Programa de Regulación del Eje HPA y nuestros Programas de Fertilidad. Cada uno tiene un precio único y cubre todo lo que necesitas para completarlo: tus consultas, pruebas de laboratorio completas y especializadas, y tu protocolo base de suplementos durante todo el tiempo que estés en el programa. Estos programas no están incluidos en ninguna membresía, y no necesitas una membresía para inscribirte. Toda membresía de Staywell, Access y Complete por igual, también aporta toques integrativos y funcionales a tu atención primaria diaria, junto con HRT y TRT estándar, control de peso y terapia de péptidos.",
@@ -3663,16 +3812,16 @@
         p102: "La Optimización Hormonal, nuestro Programa de Micotoxinas y Moho, nuestro Programa de Regulación del Eje HPA y nuestros Programas de Fertilidad son Programas de Medicina Funcional dedicados, y ninguno está incluido en una membresía. Cada uno tiene un precio único y cubre tus consultas, pruebas de laboratorio completas y especializadas, y tu protocolo base de suplementos durante toda la duración de tu programa, para que sepas exactamente qué recibes, y qué ya está pagado, antes de inscribirte. No necesitas una membresía Access o Complete para inscribirte, aunque recomendamos combinar una con tu programa para tu atención primaria diaria. Los miembros Complete reciben un precio de programa con descuento.",
         h4103: "Optimización Hormonal",
         p104: "Una exploración más profunda de tus hormonas para hombres y mujeres. Laboratorios funcionales completos, y luego un plan que comienza con hierbas, suplementos y estilo de vida, con terapia hormonal bioidéntica agregada solo si la necesitas. Tu panel hormonal completo y tu protocolo base de suplementos están cubiertos durante todo el tiempo que estés en el programa.",
-        a105: "Más Información",
+        a105: "Sobre la optimización hormonal",
         h4106: "Programa de Micotoxinas y Moho",
         p107: "Obtén respuestas reales para la fatiga, la niebla mental o los síntomas sinusales relacionados con exposición a moho o daños por agua. Las pruebas enfocadas en la causa raíz y un protocolo guiado de desintoxicación y recuperación, incluyendo tu Perfil MycoTOX en orina y los suplementos base, están cubiertos durante los 6 meses completos.",
-        a108: "Más Información",
+        a108: "Sobre el programa de moho",
         h4109: "Programa de Fertilidad Femenina",
         p110: "Dale a tu cuerpo la mejor base posible para la concepción con una evaluación hormonal y metabólica enfocada en la causa raíz para ciclos irregulares, SOP o infertilidad sin explicación. Las pruebas de laboratorio completas y tu protocolo base de suplementos están cubiertos durante los 6 meses completos.",
-        a111: "Más Información",
+        a111: "Sobre fertilidad femenina",
         h4112: "Programa de Fertilidad Masculina",
         p113: "Obtén una imagen clara de tu fertilidad y un plan para mejorarla, basado en análisis de semen, un panel hormonal masculino completo, y apoyo nutricional y de estilo de vida individualizado. Tu protocolo base de suplementos está cubierto durante los 3 meses completos, con una tarifa con descuento para parejas que lo combinan con nuestro Programa de Fertilidad Femenina.",
-        a114: "Más Información",
+        a114: "Sobre fertilidad masculina",
         p116: "Nada extra que comprar antes de empezar, y nada más que comprar en el camino: el precio de cada programa ya cubre tus consultas, pruebas de laboratorio completas y especializadas, y tu protocolo base de suplementos durante todo el programa. El único costo adicional más adelante son los suplementos individualizados adicionales recomendados según tus resultados, disponibles con 20% de descuento sobre el precio de venta al público.",
         p115: "Inscríbete en más de un Programa de Medicina Funcional y obtén 20% de descuento en el(los) programa(s) de menor precio.",
         pcherry: "Staywell Health ofrece hasta 12 meses sin intereses a través de Cherry para pacientes calificados en nuestros programas de Micotoxinas y Fertilidad. También hay planes de pago más largos, con pagos mensuales desde $61.05/mes. Los montos mensuales son estimados y están sujetos a aprobación.",
@@ -3706,7 +3855,12 @@
         a91: "Cobertura Healthshare",
         trustedfooter: "Recursos Locales de Confianza",
         p92: "Staywell Health es un espacio seguro e incluyente para todos, sin importar raza, etnia, religión, edad, discapacidad, orientación sexual, identidad de género, expresión de género o tamaño corporal.",
-        div93: "© 2026 Staywell Health, PLLC. Todos los derechos reservados."
+        div93: "© 2026 Staywell Health, PLLC. Todos los derechos reservados.",
+        h4hpa: "Programa de Regulación del Eje HPA",
+        phpa: "Primero se descartan causas médicas y luego se reconstruye tu ritmo. Un programa de causa raíz para la disfunción del eje HPA, a veces llamada fatiga suprarrenal: fatiga relacionada con el estrés, noches de cansancio sin poder relajarte y mal sueño. Incluye una evaluación de seguridad, un panel de laboratorio inicial, una fase de base por pasos y apoyo nutricional específico. Tus suplementos base están cubiertos durante los 3 meses completos.",
+        ahpa: "Sobre el programa del eje HPA",
+        h4unsure: "¿No sabes cuál programa es adecuado para ti?",
+        punsure: "Todos los programas comienzan con una consulta breve y gratuita de 15 minutos para confirmar cuál es el adecuado y responder tus preguntas, sin obligación de inscribirte."
       },
       healthshare: {
         title: "Cobertura Healthshare | Staywell Health Raleigh, NC",
@@ -3890,7 +4044,22 @@
         a52: "Cobertura Healthshare",
         trustedfooter: "Recursos Locales de Confianza",
         p53: "Staywell Health es un espacio seguro e incluyente para todos, sin importar raza, etnia, religión, edad, discapacidad, orientación sexual, identidad de género, expresión de género o tamaño corporal.",
-        div54: "© 2026 Staywell Health, PLLC. Todos los derechos reservados."
+        div54: "© 2026 Staywell Health, PLLC. Todos los derechos reservados.",
+        colAge: "Grupo de Edad",
+        colType: "Tipo de Membresía",
+        colVisit: "Tipo de Visita",
+        colFee: "Tarifa",
+        colRate: "Tarifa Mensual",
+        vVirtual: "Visita virtual (30 min)",
+        vInPerson: "Visita en persona por atención aguda o seguimiento crónico (45 min)",
+        vPhysical: "Examen físico anual (60 min)",
+        vFm: "Consulta de medicina funcional (90 min)",
+        regL: "Cuota de Inscripción",
+        regV: "$50 por persona, $100 máximo por familia, se aplica a todos los niveles de membresía",
+        payL: "Formas de Pago",
+        payV: "ACH, débito, crédito y CareCredit",
+        comL: "Compromiso",
+        comV: "No se requiere contrato, cancela cuando quieras"
       },
       "policies": {
         title: "Políticas de la Práctica | Staywell Health",
@@ -4271,6 +4440,12 @@
     return 'en';
   }
 
+  // Pages without an EN/ES toggle are written in English only, so they stay in
+  // English even when the visitor has chosen Spanish on another page.
+  function getPageLang() {
+    return document.querySelector('[data-lang-toggle]') ? getLang() : 'en';
+  }
+
   function lookup(dict, path) {
     return path.split('.').reduce(function (obj, key) {
       return obj ? obj[key] : undefined;
@@ -4279,6 +4454,7 @@
 
   function applyTranslations(lang) {
     const dict = translations[lang] || translations.en;
+    prepareSharedText();
     document.querySelectorAll('[data-i18n]').forEach(function (el) {
       const key = el.getAttribute('data-i18n');
       const value = lookup(dict, key);
@@ -4298,7 +4474,36 @@
     document.querySelectorAll('[data-lang-toggle] .lang-label').forEach(function (el) {
       el.textContent = lang === 'en' ? 'ES' : 'EN';
     });
+    // Mark the current language in the EN/ES toggle
+    document.querySelectorAll('[data-lang-option]').forEach(function (el) {
+      const option = el.getAttribute('data-lang-option');
+      el.classList.toggle('lang-active', option === lang);
+      el.setAttribute('aria-label', option === 'es' ? 'Español' : 'English');
+      if (option === lang) el.setAttribute('aria-current', 'true');
+      else el.removeAttribute('aria-current');
+    });
     addPoliciesLink(lang);
+  }
+
+  // Marks the cookie notice for translation and adds the practice's phone, address,
+  // and hours under the footer description, on every page that uses this file.
+  // If the phone, address, or hours change, update them here and on the Contact page.
+  function prepareSharedText() {
+    const cookieText = document.querySelector('#cookie-banner p');
+    const cookieButton = document.querySelector('#cookie-banner button');
+    if (cookieText && !cookieText.hasAttribute('data-i18n')) cookieText.setAttribute('data-i18n', 'shared.cookieText');
+    if (cookieButton && !cookieButton.hasAttribute('data-i18n')) cookieButton.setAttribute('data-i18n', 'shared.cookieAccept');
+
+    const blurb = document.querySelector('footer p');
+    if (blurb && document.querySelector('footer .footer-grid') && !document.querySelector('.footer-contact')) {
+      const list = document.createElement('ul');
+      list.className = 'footer-contact';
+      list.innerHTML =
+        '<li><a class="footer-contact-text" href="sms:+19192389555" data-i18n="shared.contactText"></a></li>' +
+        '<li>6837 Falls of Neuse Rd, Ste 106<br>Raleigh, NC 27615</li>' +
+        '<li data-i18n="shared.contactHours"></li>';
+      blurb.parentElement.appendChild(list);
+    }
   }
 
   // Adds a "Practice Policies" link next to "Privacy Policy" in every page footer.
@@ -4322,19 +4527,22 @@
     localStorage.setItem(STORAGE_KEY, lang);
     document.documentElement.setAttribute('lang', lang);
     applyTranslations(lang);
+    document.dispatchEvent(new CustomEvent('staywell:langchange', { detail: { lang: lang } }));
   }
 
   function initLangToggle() {
     document.querySelectorAll('[data-lang-toggle]').forEach(function (el) {
       el.addEventListener('click', function (e) {
         e.preventDefault();
-        setLang(getLang() === 'en' ? 'es' : 'en');
+        // Clicking EN or ES picks that language; clicking between them switches.
+        const option = e.target.closest('[data-lang-option]');
+        setLang(option ? option.getAttribute('data-lang-option') : (getLang() === 'en' ? 'es' : 'en'));
       });
     });
   }
 
   document.addEventListener('DOMContentLoaded', function () {
-    const lang = getLang();
+    const lang = getPageLang();
     document.documentElement.setAttribute('lang', lang);
     applyTranslations(lang);
     initLangToggle();

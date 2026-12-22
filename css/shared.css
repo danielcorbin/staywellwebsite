@@ -1,0 +1,141 @@
+/* Staywell Health: styles shared by every main page.
+   Loaded after each page's own <style> block, so header, footer, colour contrast
+   and phone layout are fixed in one place. js/main.js adds this file to any page
+   that is missing the <link> (for example a scheduled blog.html snapshot). */
+
+:root{
+  --brass-text:#7f6030;       /* brass for small text on ivory and white: 4.5:1 or better */
+  --muted-on-dark:#b3b0a0;    /* quiet text on dark olive */
+  --cookie-h:0px;             /* height of the open cookie notice, set by js/main.js */
+}
+
+/* ---------- Focus ---------- */
+a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,textarea:focus-visible{
+  outline:3px solid var(--brass-text);outline-offset:3px;border-radius:2px;
+}
+.hero a:focus-visible,.page-hero a:focus-visible,.section-olive a:focus-visible,.cta-final a:focus-visible,
+footer a:focus-visible,.cookie-banner a:focus-visible,.cookie-banner button:focus-visible{outline-color:var(--brass-light);}
+
+/* ---------- Readable brass text ---------- */
+.eyebrow,.value-card h4,.step-label,.opt-tag,.ext-box .addon-label,.detail-label,.discount-pct,
+.pillar-header p,.wl-pricing-row .wl-price,.service-tag,.resource-card .specialty,.peptide-tag,
+.member-card h4,.hs-getstarted-card h4,.category-label,.blog-post-meta,.blog-post a.read-more,
+.hs-badge,.faq-answer a,
+.nav-links a:hover,.dropdown-content a:hover,.m-service-link:hover,.contact-card a:hover,.blog-post h3 a:hover,
+.resource-card .resource-phone a:hover,.resource-card .resource-link:hover{color:var(--brass-text);}
+.section-olive .eyebrow,.section-olive .step-label,
+.hero .eyebrow,.page-hero .eyebrow{color:var(--brass-light);}
+.provider .credentials{color:var(--brass-text);}
+.blog-post-meta span,.hs-disclaimer{color:var(--ink-soft);}
+.opt-row .who small{opacity:1;}
+.footer-bottom{color:var(--muted-on-dark);}
+[data-i18n^="policies."] a{text-decoration:underline;text-decoration-color:var(--brass);text-decoration-thickness:1.5px;text-underline-offset:3px;}
+
+/* ---------- Type ---------- */
+h1,h2,h3,h4{line-height:1.2;}
+h1,h2,h3{text-wrap:balance;}
+.section-head p,.page-hero p,.cta-final p,footer p{text-wrap:pretty;}
+.eyebrow{font-size:0.75rem;line-height:1.5;}
+.service-tag,.featured-tag,.opt-tag,.peptide-tag{font-size:0.75rem;}
+
+/* ---------- Header ---------- */
+.nav-links{gap:1.6rem;}
+.nav-links > li{display:flex;align-items:center;}
+.nav-links > li > a{padding:0.6rem 0;}
+.nav-links a[aria-current="page"]{color:var(--olive-deep);font-weight:600;}
+.nav-links .nav-cta{padding:0.55rem 1.1rem;}
+.nav-links .nav-book,.nav-links .nav-book:hover{color:var(--olive-deep);}
+.nav-links .nav-book{
+  background:var(--brass);border:1px solid var(--brass);border-radius:2px;padding:0.55rem 1.1rem;
+  font-size:0.85rem;font-weight:600;letter-spacing:0.02em;white-space:nowrap;
+}
+.nav-links .nav-book:hover{background:var(--brass-light);border-color:var(--brass-light);}
+.dropdown:focus-within .dropdown-content{display:flex;}
+.lang-toggle{gap:0.15rem;}
+.nav-links .lang-toggle a{padding:0.6rem 0.35rem;}
+.nav-links .lang-toggle a.lang-active{color:var(--olive-deep);font-weight:700;text-decoration:underline;text-decoration-color:var(--brass);text-decoration-thickness:2px;text-underline-offset:5px;}
+.lang-sep{color:var(--ink-soft);}
+.hamburger{width:48px;height:48px;padding:0;align-items:center;justify-content:center;margin-right:-0.75rem;}
+.hamburger span{transition:transform .2s,opacity .2s;}
+.hamburger[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg);}
+.hamburger[aria-expanded="true"] span:nth-child(2){opacity:0;}
+.hamburger[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg);}
+
+@media(min-width:1024px){
+  .nav-links{display:flex;}
+  .hamburger{display:none;}
+}
+@media(max-width:1023px){
+  .hamburger{display:flex;}
+  .nav-links{
+    display:none;position:absolute;top:100%;left:0;right:0;background:var(--ivory);
+    flex-direction:column;align-items:stretch;gap:0;padding:0.6rem 2rem 1.6rem;
+    border-bottom:1px solid var(--line);box-shadow:0 8px 16px rgba(0,0,0,0.06);
+    /* The header stays in place, so a menu taller than the screen scrolls inside itself. */
+    max-height:calc(100vh - 125px - var(--cookie-h));max-height:calc(100dvh - 125px - var(--cookie-h));
+    overflow-y:auto;overscroll-behavior:contain;
+  }
+  .nav-links.active{display:flex;}
+  .nav-links > li{flex-shrink:0;}
+  .nav-links > li{display:block;}
+  .nav-links > li > a,.dropdown-content a{display:flex;align-items:center;min-height:44px;padding:0.3rem 0;}
+  .dropdown-content{position:static;display:flex;flex-direction:column;box-shadow:none;border:none;background:none;padding:0 0 0.5rem 1rem;min-width:0;}
+  .nav-links .dropdown-content a[style]{border-bottom:none !important;font-weight:500 !important;}
+  .nav-links .lang-toggle{display:flex;gap:0.5rem;padding:0.4rem 0 0.9rem;}
+  .nav-links .lang-toggle a{min-width:44px;justify-content:center;padding:0.3rem 0.5rem;}
+  .nav-links .lang-toggle a:first-child{margin-left:-0.5rem;}
+  .nav-links .nav-cta,.nav-links .nav-book{justify-content:center;min-height:48px;font-size:0.95rem !important;}
+  .nav-links .nav-book{margin-top:0.7rem;}
+}
+@media(max-width:600px){
+  .nav-inner{padding:0.7rem 1.5rem;}
+  .nav-logo-img{height:64px;}
+  .container{padding-left:1.5rem;padding-right:1.5rem;}
+  .nav-links{padding-left:1.5rem;padding-right:1.5rem;max-height:calc(100vh - 87px - var(--cookie-h));max-height:calc(100dvh - 87px - var(--cookie-h));}
+  .section{padding:4.5rem 0;}
+}
+
+/* ---------- Footer contact details (added by js/i18n.js) ---------- */
+.footer-contact{list-style:none;margin:1.2rem 0 0;font-style:normal;line-height:1.7;}
+.footer-contact a{color:#fff;text-decoration:underline;text-decoration-color:var(--brass);text-underline-offset:3px;}
+.footer-contact .footer-contact-text{display:inline-block;padding:0.35rem 0;font-weight:600;}
+.footer-contact span{white-space:nowrap;}
+footer li a{display:inline-block;padding:0.2rem 0;}
+footer li{margin-bottom:0.2rem;}
+
+/* ---------- Links and buttons ---------- */
+.service-link,.program-link,.spec-link,.blog-post a.read-more{display:inline-block;line-height:1.8;}
+/* The whole card opens the service, not just the small link at the bottom. */
+.service-card:has(> .service-link),.program-card:has(> .program-link),.spec-card:has(> .spec-link){position:relative;}
+.service-card > .service-link::after,.program-card > .program-link::after,.spec-card > .spec-link::after{content:"";position:absolute;inset:0;}
+
+/* ---------- Closing sections ---------- */
+.cta-final h2,.coming-soon h2{font-size:2.2rem;}
+.section-head .divider + p,.coming-soon .divider + p{margin-top:0.9rem;}
+.cta-final h2 + p{margin-top:1rem;}
+
+/* ---------- Cookie notice ---------- */
+.cookie-banner-inner button{min-height:44px;min-width:88px;font-family:inherit;}
+@media(max-width:600px){
+  .cookie-banner{padding:0.75rem 1rem;}
+  .cookie-banner-inner{flex-direction:row;flex-wrap:nowrap;align-items:center;gap:0.9rem;text-align:left;}
+  .cookie-banner-inner p{font-size:0.8rem;line-height:1.45;min-width:0;}
+}
+
+/* ---------- Floating buttons ---------- */
+/* "Pay over time" sits just above the cookie notice while that is open. On phones and
+   tablets it also waits until the visitor has scrolled past the first screen, so it never covers
+   the page's own buttons. */
+[class*="floatingEstimator-floatingContainer"]{bottom:calc(var(--cookie-h) + 24px) !important;}
+@media(max-width:1023px){
+  [class*="floatingEstimator-floatingContainer"]{bottom:calc(var(--cookie-h) + 20px) !important;transition:opacity .2s;}
+  html.at-top [class*="floatingEstimator-floatingContainer"],
+  html:has(.nav-links.active) [class*="floatingEstimator-floatingContainer"],
+  html:has(.nav-links.active) .swc-launch{opacity:0;visibility:hidden;}
+}
+
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{transition-duration:.01ms !important;animation-duration:.01ms !important;}
+  html{scroll-behavior:auto !important;}
+  .btn-brass:hover{transform:none;}
+}
